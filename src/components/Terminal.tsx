@@ -36,7 +36,7 @@ const PRESET_QUERIES: QueryPreset[] = [
     label: '> LIST PROJECTS',
     command: 'list projects',
     output: [
-      '• NeuroCode: On-Device Code-Graph Slicing & Heterogeneous Neuro-Symbolic MCP Server (JPDC Journal # JPDC-S-26-02633).',
+      '• NeuroCode: On-Device Code-Graph Slicing & Heterogeneous Neuro-Symbolic MCP Server (PyPI: neurocode-ai v1.4.0).',
       '• TBO OneDesk (OpsOS): AI-Native Enterprise Operations & Service Orchestration Platform (Zendesk & Darwinbox replacement).',
       '• AutoTwin-AI: Automotive Chassis Digital Twin & Structural Defect Detection (PyTorch & Blender Cycles).',
       '• WeldGuard-AI: In-Situ Universal Robotic Welding Surveillance & Safety Trip Platform.',
@@ -61,8 +61,8 @@ const PRESET_QUERIES: QueryPreset[] = [
     label: '> SHOW RESEARCH',
     command: 'show research',
     output: [
-      '📄 UNDER REVIEW (JPDC-S-26-02633): "On-Device Autonomous Software Engineering (NeuroCode)".',
-      '   First & Corresponding Author: Deepak R (Journal of Parallel and Distributed Computing).',
+      '📦 OPEN TECHNICAL REPORT (PyPI: neurocode-ai): "On-Device Autonomous Software Engineering (NeuroCode)".',
+      '   Author: Deepak R (Model Context Protocol / SWE-bench Lite Benchmark).',
       '🚦 UNDER REVIEW (IEEE TITS dbb571bd): "AURA: Resilient Urban Traffic Signal Control via SMDP-RL".',
       '   First Author: Deepak R (Indexed on Zenodo DOI: 10.5281/zenodo.20265628).'
     ]

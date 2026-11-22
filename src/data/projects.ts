@@ -39,11 +39,11 @@ export const projectsData: ProjectItem[] = [
   {
     id: "neurocode-ai",
     title: "NeuroCode: On-Device Code-Graph Slicing Framework",
-    subtitle: "Heterogeneous Neuro-Symbolic Model Context Protocol (MCP) Server (JPDC Journal # JPDC-S-26-02633 & PyPI v1.4.0)",
+    subtitle: "Heterogeneous Neuro-Symbolic Model Context Protocol (MCP) Server (PyPI v1.4.0 & Open Technical Report)",
     category: "fullstack",
     featured: true,
     date: "Nov 2026",
-    paperUrl: "/papers/NeuroCode_JPDC_Manuscript.pdf",
+    paperUrl: "/papers/NeuroCode_Technical_Report.pdf",
     stack: [
       "Python",
       "Model Context Protocol (MCP)",
@@ -54,7 +54,7 @@ export const projectsData: ProjectItem[] = [
       "Ollama"
     ],
     stats: [
-      { label: "Journal Submission", value: "JPDC-S-26-02633" },
+      { label: "Architecture", value: "MCP / Tree-sitter" },
       { label: "PyPI Package", value: "neurocode-ai v1.4.0" },
       { label: "SWE-bench Lite", value: "41.4% Valid / 0 OOMs" },
       { label: "RepoBench-R", value: "100% Recall @ 428 Tokens" }

@@ -86,18 +86,18 @@ export const researchData: ResearchPublication[] = [
     id: "neurocode-framework",
     title: "On-Device Autonomous Software Engineering: In-Memory Code Property Graph Reachability Slicing under Edge VRAM Constraints",
     authors: ["Deepak R"],
-    venue: "Journal of Parallel and Distributed Computing (JPDC Under Review — Manuscript # JPDC-S-26-02633)",
+    venue: "PyPI Package (neurocode-ai v1.4.0) / Technical Report",
     doi: "PyPI: neurocode-ai",
     doiUrl: "https://pypi.org/project/neurocode-ai/",
     publicationDate: "November 2026",
-    status: "Under Review",
-    pdfUrl: "/papers/NeuroCode_JPDC_Manuscript.pdf",
+    status: "Published Preprint",
+    pdfUrl: "/papers/NeuroCode_Technical_Report.pdf",
     abstract: "A lightweight, heterogeneous neuro-symbolic framework and Model Context Protocol (MCP) server enabling small language models (1.5B–14B) to solve multi-file repository bugs on consumer laptop GPUs (4GB VRAM) without OOM crashes by dividing cognitive labor between host CPU graph engines and device GPU neural synthesis.",
     keyContributions: [
       "Topological Code Property Graph (CPG) slicing with bounded 0/1 knapsack token-budget optimization.",
       "Empirical validation on SWE-bench Lite (41.4% diff apply / 9.5% resolved on 4GB VRAM) with 93.2% VRAM reduction.",
       "100% recall on RepoBench-R cross-file retrieval with 42.6% token reduction.",
-      "Submitted to Journal of Parallel and Distributed Computing (JPDC, Manuscript # JPDC-S-26-02633)."
+      "Benchmarked on SWE-bench Lite and RepoBench-R with 0 CUDA OOMs on 4GB VRAM."
     ],
     figures: [
       {
@@ -134,7 +134,7 @@ export const researchData: ResearchPublication[] = [
     citationBibtex: `@article{deepak2026neurocode,
   title={NeuroCode: Heterogeneous Code-Graph Slicing for On-Device Autonomous Software Engineering},
   author={Deepak, R.},
-  journal={IEEE Transactions on Software Engineering (Under Review)},
+  journal={PyPI: neurocode-ai, Technical Report},
   year={2026},
   note={PyPI: neurocode-ai, MCP Server}
 }`

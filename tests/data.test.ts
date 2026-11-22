@@ -82,7 +82,7 @@ describe('Data Store Integrity Tests', () => {
     expect(vga).toBeUndefined()
 
     const neurocode = researchData.find(r => r.id === 'neurocode-framework')
-    expect(neurocode?.pdfUrl).toBe('/papers/NeuroCode_JPDC_Manuscript.pdf')
+    expect(neurocode?.pdfUrl).toBe('/papers/NeuroCode_Technical_Report.pdf')
   })
 
   test('experienceData contains all 5 industrial experiences with NDA notices where applicable', () => {
