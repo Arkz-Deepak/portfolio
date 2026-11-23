@@ -5,6 +5,7 @@ import ProjectsPage from '@/app/projects/page'
 import InternshipsPage from '@/app/internships/page'
 import VortexCrawlerProject from '@/app/projects/vortex-crawler/page'
 import AutoTwinProject from '@/app/projects/autotwin-ai/page'
+import RobotArmProject from '@/app/projects/robot-arm/page'
 import ResumePage from '@/app/resume/page'
 
 // Mock RobotViewer because WebGL Canvas is mocked in jsdom
@@ -53,6 +54,13 @@ describe('Page Routes Suite Tests', () => {
     expect(screen.getAllByText(/CONVOLUTIONAL AUTOENCODER/i).length).toBeGreaterThanOrEqual(1)
     expect(screen.getAllByText(/361,174 CAD VERTICES/i).length).toBeGreaterThanOrEqual(1)
     expect(screen.getAllByText(/HACKNIMA PITCH DECK/i).length).toBeGreaterThanOrEqual(1)
+  })
+
+  test('RobotArmProject renders 6-DOF manipulator, 3D viewer, and MuJoCo specs', () => {
+    render(<RobotArmProject />)
+    expect(screen.getAllByText(/6-DOF Robotic Manipulator/i).length).toBeGreaterThanOrEqual(1)
+    expect(screen.getByTestId('robot-viewer')).toBeInTheDocument()
+    expect(screen.getAllByText(/MUJOCO DYNAMICS/i).length).toBeGreaterThanOrEqual(1)
   })
 
   test('ResumePage renders 1-page LaTeX master resume and action buttons', () => {

@@ -37,6 +37,73 @@ export interface ProjectItem {
 
 export const projectsData: ProjectItem[] = [
   {
+    id: "robotic-arm-manipulator",
+    title: "6-DOF Robotic Manipulator: CAD Parametric Assembly & MuJoCo Digital Twin",
+    subtitle: "Articulated Industrial Manipulator Assembly, ROS 2 URDF/Xacro Package & Physics Simulation",
+    category: "robotics",
+    featured: true,
+    date: "Nov 2026",
+    model3dUrl: "/models/robot-arm.glb",
+    cadSpecs: [
+      "10-Component Parametric CAD Assembly (Millimeter-to-Meter 0.001 Mesh Scale)",
+      "6-DOF Revolute Joint Articulation + Parallel Slider Gripper End-Effector",
+      "MuJoCo MJCF High-Fidelity Physics Model (ImplicitFast Integrator, 2ms Step)",
+      "Verified Link Inertial Tensors (46.1kg Base, 18.6kg Shoulder, 8.3kg Upper Arm)",
+      "Closed-Loop PD Actuators with Proportional (kp 50-450) and Velocity (kv 5-45) Gains",
+      "Comprehensive Contact Exclusion Matrix (10 Pairs) Eliminating Internal Mesh Clashing",
+      "ROS 2 Jazzy URDF / Xacro Description Package with Gazebo Transmission Plugins",
+      "Real-Time Python Interactive Kinematics & Sinusoidal Trajectory Simulation"
+    ],
+    stack: [
+      "Autodesk Fusion 360",
+      "MuJoCo Physics",
+      "ROS 2 Jazzy",
+      "URDF / Xacro",
+      "Python",
+      "Kinematics & Dynamics"
+    ],
+    stats: [
+      { label: "Kinematic Architecture", value: "6-DOF + Gripper" },
+      { label: "Simulation Engine", value: "MuJoCo 500 Hz" },
+      { label: "Actuator Loop", value: "2 ms Timestep" },
+      { label: "End-Effector", value: "Parallel Slide Gripper" }
+    ],
+    caseStudySlug: "/projects/robot-arm",
+    media: {
+      type: "image",
+      url: "/images/projects/robot-arm-preview.png",
+      aspectRatio: "16:9"
+    },
+    gallery: [
+      {
+        title: "MuJoCo Realistic Ground & Lighting Render",
+        type: "image",
+        url: "/images/projects/robot-arm-enhanced.png",
+        caption: "Physically based render showing textured grid floor, shadow projection, and high-contrast link materials."
+      },
+      {
+        title: "Home Keyframe Upright Pose",
+        type: "image",
+        url: "/images/projects/robot-arm-preview.png",
+        caption: "Upright natural configuration ready for pick-and-place and trajectory execution."
+      }
+    ],
+    summary: "Engineered and validated a full 6-DOF industrial articulated robot arm with a parallel gripper end-effector. Exported from 3D CAD into a fully functional MuJoCo physics simulation environment (MJCF) and ROS 2 URDF/Xacro description package. Configured realistic link masses, inertial tensors, joint velocity limits, contact exclusion pairs, and tuned proportional-derivative (PD) actuators for real-time trajectory execution.",
+    highlights: [
+      "Designed complete 10-link CAD parametric assembly from base mounting plate to dual-finger gripper.",
+      "Configured MuJoCo MJCF physics simulation with custom material shaders, contact exclusions, and 2ms implicit integration.",
+      "Engineered ROS 2 Xacro and Gazebo transmission configurations for downstream MoveIt 2 motion planning.",
+      "Validated sinusoidal joint trajectory tracking and gripper actuation via Python MuJoCo viewer at 500 Hz."
+    ],
+    architectureMermaid: `graph TD
+      CAD["Fusion 360 Parametric Assembly"] --> STL["10x STL Link Meshes (0.001 Scale)"]
+      CAD --> URDF["ROS 2 Xacro / Gazebo Transmissions"]
+      CAD --> MJCF["MuJoCo MJCF Physical Model"]
+      MJCF --> Physics["MuJoCo 500 Hz ImplicitFast Integrator"]
+      Physics --> Controller["Python Kinematic Controller (view_robot.py)"]
+      Controller --> Motion["Sinusoidal Multi-Joint Trajectory Execution"]`
+  },
+  {
     id: "neurocode-ai",
     title: "NeuroCode: On-Device Code-Graph Slicing Framework",
     subtitle: "Heterogeneous Neuro-Symbolic Model Context Protocol (MCP) Server (PyPI v1.4.0 & Open Technical Report)",
