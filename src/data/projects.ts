@@ -104,6 +104,74 @@ export const projectsData: ProjectItem[] = [
       Controller --> Motion["Sinusoidal Multi-Joint Trajectory Execution"]`
   },
   {
+    id: "name-that-llm",
+    title: "Name That LLM: Stylometric & Perplexity Model Attribution",
+    subtitle: "Kaggle Competition — Multi-LM Perplexity, DeBERTa-v3 ArcFace & Cross-Family Arbitrator",
+    category: "ai-vision",
+    featured: true,
+    date: "Dec 2026",
+    competition: "Kaggle Competition (Name That LLM)",
+    stack: [
+      "PyTorch",
+      "DeBERTa-v3-Large",
+      "ArcFace Metric Learning",
+      "Qwen / GLM Perplexity",
+      "Bayesian Ensembling",
+      "Kaggle"
+    ],
+    stats: [
+      { label: "Architecture", value: "DeBERTa + ArcFace" },
+      { label: "Calibration", value: "Multi-LM Perplexity" },
+      { label: "Iterations", value: "124+ Kernel Runs" },
+      { label: "Ensemble", value: "Bayesian Arbitrator" }
+    ],
+    demoUrl: "https://www.kaggle.com/code/deepark121/ntl-v124-731a-collision-08-qwen",
+    media: {
+      type: "image",
+      url: "/images/projects/neurocode-architecture.png",
+      aspectRatio: "16:9"
+    },
+    summary: "Engineered a multi-stage LLM attribution pipeline for the Kaggle Name That LLM competition, combining DeBERTa-v3-Large metric learning (ArcFace), multi-LM log-likelihood/perplexity features, and a Bayesian cross-family bleed arbitrator across 124+ iterative Kaggle kernel experiments.",
+    highlights: [
+      "Trained DeBERTa-v3-Large with ArcFace angular margin loss for fine-grained stylometric embedding separation.",
+      "Built multi-LM perplexity CV pipelines and soft-invariant collision resolvers across sibling model families.",
+      "Integrated length-aware Bayesian priors and hierarchical soft ensembling for robust leaderboard generalization."
+    ]
+  },
+  {
+    id: "gga-async-vlm-agent",
+    title: "GGA Async VLM Agent: Asynchronous Vision-Language Game Agent",
+    subtitle: "Kaggle Competition — Non-Blocking VLM Reasoning & Action Execution Loop",
+    category: "ai-vision",
+    featured: true,
+    date: "Dec 2026",
+    competition: "Kaggle Game Agent Challenge",
+    stack: [
+      "Python",
+      "Vision-Language Models",
+      "AsyncIO",
+      "POMDP Control",
+      "Kaggle"
+    ],
+    stats: [
+      { label: "Execution", value: "Async Non-Blocking" },
+      { label: "Modality", value: "Vision-Language (VLM)" },
+      { label: "Target", value: "Interactive Environments" },
+      { label: "Platform", value: "Kaggle Kernels" }
+    ],
+    demoUrl: "https://www.kaggle.com/code/deepark121/gga-async-vlm-agent",
+    media: {
+      type: "image",
+      url: "/images/projects/neuroarc-architecture.png",
+      aspectRatio: "16:9"
+    },
+    summary: "Developed an asynchronous Vision-Language Model (VLM) game agent for interactive Kaggle agent environments, decoupling visual state perception from real-time action dispatch to prevent inference bottlenecks.",
+    highlights: [
+      "Decoupled VLM reasoning from environment stepping using an asynchronous execution pipeline.",
+      "Designed structured state-action prompting for real-time interactive decision making."
+    ]
+  },
+  {
     id: "neurocode-ai",
     title: "NeuroCode: On-Device Code-Graph Slicing Framework",
     subtitle: "Heterogeneous Neuro-Symbolic Model Context Protocol (MCP) Server (PyPI v1.4.0 & Open Technical Report)",

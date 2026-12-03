@@ -48,6 +48,8 @@ describe('Data Store Integrity Tests', () => {
     expect(projectIds).toContain('weldguard-ai')
     expect(projectIds).toContain('hybrid-vortex-crawler')
     expect(projectIds).toContain('robotic-arm-manipulator')
+    expect(projectIds).toContain('name-that-llm')
+    expect(projectIds).toContain('gga-async-vlm-agent')
     expect(projectIds).toContain('oomwoo-coverage-planner')
     expect(projectIds).toContain('tbo-onedesk')
 
