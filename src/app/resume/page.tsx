@@ -78,6 +78,34 @@ export default function ResumePage() {
         </a>
       </div>
 
+      {/* Domain-Specific Tailored Resumes */}
+      <div className="mb-8">
+        <h2 className="text-xs font-orbitron font-bold tracking-widest text-slate-600 dark:text-cyan-400 uppercase mb-3">
+          DOMAIN-SPECIFIC 1-PAGE RESUMES (PDF)
+        </h2>
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
+          {[
+            { title: 'Physical AI', file: '/Deepak_R_Physical_AI_Resume.pdf', name: 'Deepak_R_Physical_AI_Resume.pdf' },
+            { title: 'Mechanics & CAD', file: '/Deepak_R_Mechanics_CAD_Resume.pdf', name: 'Deepak_R_Mechanics_CAD_Resume.pdf' },
+            { title: 'Computer Science', file: '/Deepak_R_Computer_Science_Resume.pdf', name: 'Deepak_R_Computer_Science_Resume.pdf' },
+            { title: 'Robotics', file: '/Deepak_R_Robotics_Resume.pdf', name: 'Deepak_R_Robotics_Resume.pdf' },
+            { title: 'Embedded Systems', file: '/Deepak_R_Embedded_Systems_Resume.pdf', name: 'Deepak_R_Embedded_Systems_Resume.pdf' },
+          ].map((r) => (
+            <a
+              key={r.title}
+              href={r.file}
+              download={r.name}
+              className="p-3.5 rounded-xl border bg-white border-slate-200 hover:border-blue-500 hover:bg-blue-50/50 dark:bg-gray-900/60 dark:border-cyan-500/30 dark:hover:border-cyan-400 dark:hover:bg-cyan-950/40 shadow-sm transition-all flex items-center justify-between gap-2 group"
+            >
+              <span className="text-xs font-orbitron font-bold text-slate-900 dark:text-white group-hover:text-blue-700 dark:group-hover:text-cyan-300">
+                {r.title}
+              </span>
+              <FaDownload className="text-xs text-slate-400 group-hover:text-blue-600 dark:group-hover:text-cyan-400 shrink-0" />
+            </a>
+          ))}
+        </div>
+      </div>
+
       {/* Embedded Live PDF Document Viewer */}
       <div className="w-full rounded-2xl border bg-white border-slate-200 shadow-xl dark:bg-gray-900/50 dark:border-cyan-500/30 overflow-hidden mb-12">
         <div className="p-3 bg-slate-100 dark:bg-black/60 border-b border-slate-200 dark:border-cyan-500/20 flex items-center justify-between text-xs font-mono">

@@ -1,0 +1,120 @@
+%-------------------------------------------------------------------------------
+% Deepak R - Computer Science \& Systems Engineering Resume (Full 1-Page)
+%-------------------------------------------------------------------------------
+\documentclass[letterpaper,10pt]{article}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{geometry}
+
+\geometry{top=0.40in, bottom=0.40in, left=0.45in, right=0.45in}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{\vspace{-2pt}\bfseries\scshape\normalsize}{}{0em}{}[\vspace{-1pt}\hrule height 0.5pt \vspace{3pt}]
+\titlespacing*{\section}{0pt}{9pt}{3pt}
+\setlist[itemize]{leftmargin=12pt, label=$\bullet$, itemsep=1.2pt, topsep=2pt, parsep=0pt, partopsep=0pt}
+
+\begin{document}
+
+\begin{center}
+    {\LARGE \textbf{Deepak R}} \\ \vspace{3pt}
+    \small Chennai, TN $|$ \href{tel:+916369614424}{+91 63696 14424} $|$ \href{mailto:deepak121289@outlook.com}{deepak121289@outlook.com} \\ \vspace{2pt}
+    \href{https://github.com/Arkz-Deepak}{github.com/Arkz-Deepak} $|$
+    \href{https://linkedin.com/in/robotics-deepak}{linkedin.com/in/robotics-deepak} $|$
+    \href{https://deepak-arkz.me}{deepak-arkz.me} $|$
+    \href{https://orcid.org/0009-0000-2500-9093}{ORCID: 0009-0000-2500-9093}
+\end{center}
+\vspace{-6pt}
+
+\section{Professional Summary}
+\small{\textbf{Robotics and Automation Engineer} \& open-source systems builder (CGPA: 9.2/10.0, Anna University). Author of \textbf{NeuroCode} (\href{https://pypi.org/project/neurocode-ai/}{neurocode-ai} on PyPI), Kaggle Top 100 competitor (Rank \#72), and ARC Prize 2026 contender. Experienced in Python, C++, Rust, Model Context Protocol (MCP) servers, graph algorithms, and distributed backend orchestration.}
+
+\section{Education}
+\noindent
+\href{https://dhaanish.org}{\textbf{Dhaanish Ahmed College of Engineering}} (\href{https://www.annauniv.edu}{\textbf{Anna University}}) \hfill \textbf{Chennai, India} \\
+\textit{Bachelor of Engineering (B.E.) in Robotics and Automation -- CGPA: 9.2/10.0} \hfill \textit{May 2024 -- May 2028} \\
+\begin{itemize}
+    \item \textbf{Relevant Coursework:} Data Structures \& Algorithms, Machine Learning, Control Systems, Embedded Systems, Digital Circuits, ROS 2 Navigation.
+\end{itemize}
+
+\section{Software \& Systems Experience}
+\noindent
+\href{https://wildplant.in}{\textbf{Wildplant Terrestrial Solutions Pvt Ltd}} -- \textit{Software Systems Intern (Under NDA)} \hfill \textbf{Remote $|$ Jul 2026 -- Aug 2026} \\
+\begin{itemize}
+    \item Architected software platforms and secure RESTful backend APIs in Python for proprietary internal systems under NDA.
+    \item Optimized backend data flows and integrated real-time telemetry streaming for internal developer dashboards.
+\end{itemize}
+\vspace{2pt}
+
+\noindent
+\href{https://precise3dm.com}{\textbf{Precise3DM}} -- \textit{Automation \& Data Engineering Intern} \hfill \textbf{Chennai, India $|$ Jun 2026 -- Jul 2026} \\
+\begin{itemize}
+    \item Developed automated ETL data processing pipelines and web scrapers integrating REST APIs, eliminating manual ingestion.
+    \item Built structured validation logic and automated logging routines to ensure high pipeline reliability and data integrity.
+\end{itemize}
+\vspace{2pt}
+
+\noindent
+\href{https://tamizhanskill.com}{\textbf{Tamizhan Skills (RISE Programs)}} -- \textit{AI \& Autonomous Systems Intern} \hfill \textbf{Remote $|$ Dec 2025 -- Mar 2026} \\
+\begin{itemize}
+    \item Trained CNN models in TensorFlow/Keras for image classification and engineered NLP text anomaly detection classifiers.
+\end{itemize}
+
+\section{Publications, Open-Source \& Achievements}
+\noindent
+\href{https://doi.org/10.5281/zenodo.20265628}{\textbf{''AURA: Resilient Urban Traffic Signal Control via Semi-Markov RL''}} \hfill \textbf{IEEE TITS Under Review} \\
+\begin{itemize}
+    \item Formulated Semi-Markov RL with action-duration bounds and shockwave-mitigated emergency preemption (42\% faster dissipation).
+    \item \textbf{Honors:} Kaggle Top 100 (Rank \#72), ARC Prize 2026 (\href{https://www.kaggle.com/code/deepark121/neuroarc-interactive-arc3}{NeuroARC} at 510 FPS), Top Finalist (Build 2026 $\times$ ByteAsk), Finalist (HackNIMA 2026), Technical Interviewee (Google Summer 2027 DCT Track).
+\end{itemize}
+
+\section{Computer Science \& AI Systems Projects}
+\noindent
+\href{https://pypi.org/project/neurocode-ai/}{\textbf{NeuroCode: Heterogeneous Code-Graph Slicing Framework}} -- \textit{Python, MCP, Tree-sitter} \hfill \textbf{PyPI v1.4.0} \\
+\begin{itemize}
+    \item Published \href{https://pypi.org/project/neurocode-ai/}{\textbf{neurocode-ai v1.4.0}} on PyPI with an MCP server for local LLMs; resolved SWE-bench Lite on 4GB VRAM laptop GPUs (0 OOMs), 100\% recall on RepoBench-R, cutting prompt context token overhead by up to 90\%.
+\end{itemize}
+\vspace{2pt}
+
+\noindent
+\href{https://www.kaggle.com/code/deepark121/ntl-v124-731a-collision-08-qwen}{\textbf{Name That LLM: Stylometric \& Perplexity Attribution}} -- \textit{PyTorch, DeBERTa-v3, ArcFace} \hfill \textbf{Kaggle Dec 2026} \\
+\begin{itemize}
+    \item Engineered a multi-stage LLM attribution pipeline combining DeBERTa-v3-Large ArcFace metric learning, multi-LM perplexity CV, and a Bayesian cross-family bleed arbitrator across 124+ iterative Kaggle kernel runs.
+\end{itemize}
+\vspace{2pt}
+
+\noindent
+\href{https://github.com/Arkz-Deepak/TBO.com-Hackathon}{\textbf{TBO OneDesk (OpsOS): Enterprise Service Orchestration}} -- \textit{FastAPI, FSM, Python} \hfill \textbf{TBO Hackathon} \\
+\begin{itemize}
+    \item Architected an AI-native operations platform using deterministic Finite State Machines (FSMs) and FastAPI for SLA-enforced routing.
+\end{itemize}
+\vspace{2pt}
+
+\noindent
+\href{https://www.kaggle.com/code/deepark121/gga-async-vlm-agent}{\textbf{GGA Async VLM Agent: Asynchronous Vision-Language Agent}} -- \textit{Python, VLM, AsyncIO} \hfill \textbf{Kaggle Dec 2026} \\
+\begin{itemize}
+    \item Developed a non-blocking VLM agent decoupling visual perception from real-time action dispatch in interactive environments.
+\end{itemize}
+
+\section{Technical Skills}
+\begin{itemize}
+    \item \textbf{Languages:} Python, C++, C, SQL, Rust, Bash.
+    \item \textbf{Systems \& Infrastructure:} Model Context Protocol (MCP), Tree-sitter Code Property Graphs, FastAPI, Docker, Linux (Ubuntu 24.04), Git/GitHub CI/CD, Flex \& Bison.
+    \item \textbf{AI \& Machine Learning:} PyTorch, DeBERTa-v3, ArcFace, Multi-Agent RL, Diffusion Transformers, OpenCV, Scikit-learn, TensorFlow.
+    \item \textbf{Robotics \& Tools:} ROS 2 (Jazzy), MuJoCo Physics, Gazebo Harmonic, \LaTeX, \href{https://huggingface.co/Arkz121}{Hugging Face (@Arkz121)}.
+\end{itemize}
+
+\end{document}

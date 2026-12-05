@@ -1,0 +1,126 @@
+%-------------------------------------------------------------------------------
+% Deepak R - Physical AI \& Embodied Intelligence Resume (Full 1-Page)
+%-------------------------------------------------------------------------------
+\documentclass[letterpaper,10pt]{article}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{geometry}
+
+\geometry{top=0.40in, bottom=0.40in, left=0.45in, right=0.45in}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{\vspace{-2pt}\bfseries\scshape\normalsize}{}{0em}{}[\vspace{-1pt}\hrule height 0.5pt \vspace{3pt}]
+\titlespacing*{\section}{0pt}{9pt}{3pt}
+\setlist[itemize]{leftmargin=12pt, label=$\bullet$, itemsep=1.2pt, topsep=2pt, parsep=0pt, partopsep=0pt}
+
+\begin{document}
+
+\begin{center}
+    {\LARGE \textbf{Deepak R}} \\ \vspace{3pt}
+    \small Chennai, TN $|$ \href{tel:+916369614424}{+91 63696 14424} $|$ \href{mailto:deepak121289@outlook.com}{deepak121289@outlook.com} \\ \vspace{2pt}
+    \href{https://github.com/Arkz-Deepak}{github.com/Arkz-Deepak} $|$
+    \href{https://linkedin.com/in/robotics-deepak}{linkedin.com/in/robotics-deepak} $|$
+    \href{https://deepak-arkz.me}{deepak-arkz.me} $|$
+    \href{https://orcid.org/0009-0000-2500-9093}{ORCID: 0009-0000-2500-9093}
+\end{center}
+\vspace{-6pt}
+
+\section{Professional Summary}
+\small{\textbf{Robotics and Automation Engineer} (B.E. Robotics \& Automation, CGPA: 9.2/10.0, Anna University) specializing in \textbf{Physical AI}, physics-based simulation (MuJoCo, Gazebo), vision-language agents, and edge computer vision. Proven track record building 500 Hz articulated manipulator digital twins, asynchronous VLM game agents, and real-time industrial vision surveillance systems.}
+
+\section{Education}
+\noindent
+\href{https://dhaanish.org}{\textbf{Dhaanish Ahmed College of Engineering}} (\href{https://www.annauniv.edu}{\textbf{Anna University}}) \hfill \textbf{Chennai, India} \\
+\textit{Bachelor of Engineering (B.E.) in Robotics and Automation -- CGPA: 9.2/10.0} \hfill \textit{May 2024 -- May 2028} \\
+\begin{itemize}
+    \item \textbf{Relevant Coursework:} Industrial Robotics, Kinematics \& Dynamics, Machine Learning, Control Systems, Embedded Systems, ROS 2 Navigation, Computer Integrated Manufacturing.
+\end{itemize}
+
+\section{Experience}
+\noindent
+\href{https://tamizhanskill.com}{\textbf{Tamizhan Skills (RISE Programs)}} -- \textit{AI \& Autonomous Systems Intern} \hfill \textbf{Remote $|$ Dec 2025 -- Mar 2026} \\
+\begin{itemize}
+    \item Configured ROS 2 Nav2 navigation stacks, costmaps, and multi-sensor fusion (LiDAR, IMU, Odometry) in Gazebo physics simulations.
+    \item Trained CNN models in TensorFlow/Keras for visual classification and engineered NLP anomaly detection pipelines.
+\end{itemize}
+\vspace{2pt}
+
+\noindent
+\href{https://wildplant.in}{\textbf{Wildplant Terrestrial Solutions Pvt Ltd}} -- \textit{Software Systems Intern (Under NDA)} \hfill \textbf{Remote $|$ Jul 2026 -- Aug 2026} \\
+\begin{itemize}
+    \item Architected Python RESTful backend APIs and real-time telemetry streaming pipelines for proprietary internal systems under NDA.
+\end{itemize}
+\vspace{2pt}
+
+\noindent
+\href{https://precise3dm.com}{\textbf{Precise3DM}} -- \textit{Automation \& Data Engineering Intern} \hfill \textbf{Chennai, India $|$ Jun 2026 -- Jul 2026} \\
+\begin{itemize}
+    \item Built automated ETL data pipelines and structured validation routines integrating REST APIs, eliminating manual ingestion.
+\end{itemize}
+\vspace{2pt}
+
+\noindent
+\href{https://chennaiport.gov.in}{\textbf{Chennai Port Authority}} -- \textit{Industrial Engineering Intern} \hfill \textbf{Chennai, India $|$ Dec 2025} \\
+\begin{itemize}
+    \item Analyzed PLC-driven port automation systems, pneumatic actuators, and industrial diesel locomotive powertrains.
+\end{itemize}
+
+\section{Publications \& Achievements}
+\noindent
+\href{https://doi.org/10.5281/zenodo.20265628}{\textbf{''AURA: Resilient Urban Traffic Signal Control via Semi-Markov RL''}} \hfill \textbf{IEEE TITS Under Review} \\
+\begin{itemize}
+    \item Formulated SMDP-RL with action-duration bounds and shockwave-mitigated emergency preemption (42\% faster dissipation).
+    \item \textbf{Honors:} Kaggle Top 100 (Rank \#72), ARC Prize 2026 (\href{https://www.kaggle.com/code/deepark121/neuroarc-interactive-arc3}{NeuroARC} at 510 FPS, 98.4\% hit rate), HackNIMA 2026 Finalist, Build 2026 $\times$ ByteAsk Top Finalist, Google Summer 2027 DCT Technical Interviewee.
+\end{itemize}
+
+\section{Physical AI \& Simulation Projects}
+\noindent
+\href{https://deepak-arkz.me/projects/robot-arm}{\textbf{6-DOF Robotic Manipulator: CAD Assembly \& MuJoCo Digital Twin}} -- \textit{MuJoCo, ROS 2, Python} \hfill \textbf{Nov 2026} \\
+\begin{itemize}
+    \item Engineered a 10-link articulated manipulator with parallel slide gripper in MuJoCo MJCF (500 Hz ImplicitFast integrator, 2ms step); configured link inertial tensors, 10-pair contact exclusions, and tuned PD actuators ($k_p$ 50--450) for trajectory execution.
+\end{itemize}
+\vspace{2pt}
+
+\noindent
+\href{https://github.com/Arkz-Deepak/WeldGuard-AI}{\textbf{WeldGuard-AI: In-Situ Robotic Welding Vision Surveillance}} -- \textit{PyTorch, ConvLSTM, OpenCV} \hfill \textbf{Oct 2026} \\
+\begin{itemize}
+    \item Built edge vision surveillance with ambient glare exclusion ($T_0$ mask), $400\times400$ torch-tip ROI tracking (13.6x speedup), Weld Pool Geometry Monitoring (WPGM), and zero-flapping safety E-STOP.
+\end{itemize}
+\vspace{2pt}
+
+\noindent
+\href{https://github.com/Arkz-Deepak/AutoTwin-AI}{\textbf{AutoTwin-AI: Chassis Digital Twin \& Defect Detection}} -- \textit{PyTorch, Blender Cycles OptiX} \hfill \textbf{Sep 2026} \\
+\begin{itemize}
+    \item Trained PyTorch convolutional autoencoders on 5,000+ OptiX synthetic CAD renders to isolate weld defects via $|I - \hat{I}|$ heatmaps ($<$42 ms).
+\end{itemize}
+\vspace{2pt}
+
+\noindent
+\href{https://www.kaggle.com/code/deepark121/gga-async-vlm-agent}{\textbf{GGA Async VLM Agent: Asynchronous Vision-Language Agent}} -- \textit{Python, VLM, AsyncIO} \hfill \textbf{Dec 2026} \\
+\begin{itemize}
+    \item Developed a non-blocking VLM agent decoupling visual state perception from real-time action dispatch in interactive POMDP environments.
+\end{itemize}
+
+\section{Technical Skills}
+\begin{itemize}
+    \item \textbf{Physical AI \& Simulation:} MuJoCo Physics, LeRobot, ROS 2 (Jazzy), MoveIt 2, Gazebo Harmonic, Nav2, SLAM Toolbox, URDF/Xacro.
+    \item \textbf{AI \& Vision:} PyTorch, Diffusion Transformers (DiT), Flow Matching, ConvLSTM, Autoencoders, OpenCV, YOLO (v8/v11), TensorFlow.
+    \item \textbf{Embedded \& Hardware:} STM32, ESP32 (FreeRTOS), Raspberry Pi 4, BTS7960 Drivers, OpenPLC, LiDAR, IMU, Optical Encoders.
+    \item \textbf{Languages \& Systems:} Python, C++, C, Rust, Bash, SQL, Linux (Ubuntu 24.04), Docker, Git, \href{https://huggingface.co/Arkz121}{Hugging Face (@Arkz121)}.
+\end{itemize}
+
+\end{document}
