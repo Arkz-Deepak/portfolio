@@ -43,7 +43,12 @@ const jsonLd = {
         'Deepak R (Robotics & Automation)'
       ],
       url: 'https://www.deepak-arkz.me',
-      image: 'https://www.deepak-arkz.me/deepak.png',
+      image: {
+        '@type': 'ImageObject',
+        url: 'https://www.deepak-arkz.me/deepak.png',
+        contentUrl: 'https://www.deepak-arkz.me/deepak.png',
+        caption: 'Deepak R (Robotics Deepak) — Robotics and Automation Engineer'
+      },
       jobTitle: 'Robotics & Automation Engineer | Physical AI Researcher',
       description: 'Official engineering portfolio and research archives of Deepak R (Robotics Deepak) — B.E. Robotics & Automation engineering student at Dhaanish Ahmed College of Engineering (DACE, Anna University) specializing in Physical AI, Embodied Robotics (MuJoCo/LeRobot), ROS 2 Jazzy, Autonomous Mobile Robots, Sim-to-Real Digital Twins, and Computer Vision.',
       sameAs: [
@@ -160,6 +165,12 @@ export const metadata: Metadata = {
     siteName: 'Deepak R Portfolio',
     images: [
       {
+        url: 'https://www.deepak-arkz.me/deepak.png',
+        width: 800,
+        height: 800,
+        alt: 'Deepak R — Robotics and Automation Engineer'
+      },
+      {
         url: '/images/og-card.png',
         width: 1200,
         height: 630,
@@ -171,7 +182,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Deepak R | Robotics & Automation Engineer',
     description: 'Physical AI, ROS 2 Jazzy, Autonomous Systems & Sim-to-Real Digital Twins.',
-    images: ['/images/og-card.png']
+    images: ['https://www.deepak-arkz.me/deepak.png', '/images/og-card.png']
   },
   verification: {
     google: 'EKpIS6UNRNpVPF-jDOJP4EqSZTAx_5HKQ-0QaxpFwRo',

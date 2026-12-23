@@ -9,7 +9,7 @@ describe('ProfileAvatar Component Fallback Suite', () => {
     const img = screen.getByTestId('profile-avatar-img')
     expect(img).toBeInTheDocument()
     expect(img).toHaveAttribute('src', profileData.avatarUrl || '/deepak.png')
-    expect(img).toHaveAttribute('alt', profileData.name)
+    expect(img).toHaveAttribute('alt', `${profileData.name} — Robotics and Automation Engineer`)
   })
 
   test('falls back to Google Drive CDN URL on first load error', () => {

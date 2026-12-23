@@ -83,8 +83,9 @@ export default function ResumePage() {
         <h2 className="text-xs font-orbitron font-bold tracking-widest text-slate-600 dark:text-cyan-400 uppercase mb-3">
           DOMAIN-SPECIFIC 1-PAGE RESUMES (PDF)
         </h2>
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
           {[
+            { title: 'Academic CV (2-Page)', file: '/Deepak_R_Academic_CV.pdf', name: 'Deepak_R_Academic_CV.pdf' },
             { title: 'Physical AI', file: '/Deepak_R_Physical_AI_Resume.pdf', name: 'Deepak_R_Physical_AI_Resume.pdf' },
             { title: 'Mechanics & CAD', file: '/Deepak_R_Mechanics_CAD_Resume.pdf', name: 'Deepak_R_Mechanics_CAD_Resume.pdf' },
             { title: 'Computer Science', file: '/Deepak_R_Computer_Science_Resume.pdf', name: 'Deepak_R_Computer_Science_Resume.pdf' },

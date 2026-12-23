@@ -17,7 +17,7 @@ export interface ProjectItem {
   jekyllTheme?: string;
   paperUrl?: string;
   caseStudySlug?: string;
-  media: {
+  media?: {
     type: 'video' | 'gif' | 'image';
     url: string;
     poster?: string;
@@ -126,11 +126,6 @@ export const projectsData: ProjectItem[] = [
       { label: "Ensemble", value: "Bayesian Arbitrator" }
     ],
     demoUrl: "https://www.kaggle.com/code/deepark121/ntl-v124-731a-collision-08-qwen",
-    media: {
-      type: "image",
-      url: "/images/projects/neurocode-architecture.png",
-      aspectRatio: "16:9"
-    },
     summary: "Engineered a multi-stage LLM attribution pipeline for the Kaggle Name That LLM competition, combining DeBERTa-v3-Large metric learning (ArcFace), multi-LM log-likelihood/perplexity features, and a Bayesian cross-family bleed arbitrator across 124+ iterative Kaggle kernel experiments.",
     highlights: [
       "Trained DeBERTa-v3-Large with ArcFace angular margin loss for fine-grained stylometric embedding separation.",
@@ -160,11 +155,6 @@ export const projectsData: ProjectItem[] = [
       { label: "Platform", value: "Kaggle Kernels" }
     ],
     demoUrl: "https://www.kaggle.com/code/deepark121/gga-async-vlm-agent",
-    media: {
-      type: "image",
-      url: "/images/projects/neuroarc-architecture.png",
-      aspectRatio: "16:9"
-    },
     summary: "Developed an asynchronous Vision-Language Model (VLM) game agent for interactive Kaggle agent environments, decoupling visual state perception from real-time action dispatch to prevent inference bottlenecks.",
     highlights: [
       "Decoupled VLM reasoning from environment stepping using an asynchronous execution pipeline.",
@@ -252,11 +242,6 @@ export const projectsData: ProjectItem[] = [
     cadUrl: "https://a360.co/3TZt13C",
     githubUrl: "https://a360.co/3TZt13C",
     caseStudySlug: "/projects/vortex-crawler",
-    media: {
-      type: "image",
-      url: "/urban-traffic.jpg",
-      aspectRatio: "16:9"
-    },
     summary: "Designed a 3D parametric CAD concept and mechatronic architecture in Autodesk Fusion 360 for an active aerodynamic vortex wall-climbing robot (70mm EDF generating 45 N holding downforce combined with passive N52 magnetic track locking). Modeled the complete assembly and formulated the dual-tier control hierarchy (ROS 2 Jazzy supervisor and ESP32 FreeRTOS actuation) for vertical Non-Destructive Evaluation (NDE) storage tank inspection, developed for the NeX-Gen Robotics Challenge 2026 concept presentation.",
     highlights: [
       "Engineered complete 3D parametric CAD assembly in Autodesk Fusion 360 with 3mm CNC carbon fiber base plates, Pololu 30T rubber tracks, and 4x 164 RPM planetary gear motors.",
@@ -391,11 +376,6 @@ export const projectsData: ProjectItem[] = [
     docsUrl: "https://lab.deepak-arkz.me/oomwoo-clean-and-map-arkz/",
     jekyllTheme: "Slate",
     caseStudySlug: "/projects",
-    media: {
-      type: "image",
-      url: "/urban-traffic.jpg",
-      aspectRatio: "16:9"
-    },
     summary: "Authored core open-source coverage planning modules for the OOMWOO autonomous vacuum robot (oomwoo_clean_and_map). Implemented Boustrophedon Cellular Decomposition (BCD) for complete workspace coverage and integrated SLAM Toolbox for online map generation and localization under ROS 2 Jazzy.",
     highlights: [
       "Integrated Nav2 costmap layers and custom path generation nodes for obstacle-dense room navigation.",
@@ -427,11 +407,6 @@ export const projectsData: ProjectItem[] = [
       { label: "Compliance", value: "DPDP Act 2023 PII Mask" }
     ],
     githubUrl: "https://github.com/Arkz-Deepak",
-    media: {
-      type: "image",
-      url: "/images/research/neurocode-architecture.png",
-      aspectRatio: "16:9"
-    },
     summary: "Architected TBO OneDesk (OpsOS), an AI-native operations and service orchestration platform that unifies external B2B travel operations (Zendesk replacement) and internal employee operations (Darwinbox replacement) into a single, policy-governed event-driven engine. Features multi-factor ticket routing, travel-aware dynamic SLAs, autonomous cross-team loops with mock IT/Admin/Finance APIs, non-negotiable Human Reserved Gates for sensitive actions, and DPDP Act 2023 PII sanitization. Built with a declarative YAML plugin registry allowing new enterprise service lines to be registered live on stage in under 5 minutes without engine recompilation.",
     highlights: [
       "Replaced disconnected Zendesk and Darwinbox SaaS silos into a unified event-driven engine with dynamic context-aware SLAs.",
@@ -494,11 +469,6 @@ export const projectsData: ProjectItem[] = [
     docsUrl: "https://lab.deepak-arkz.me/Scholarship-Policy-Compliance-Bot/",
     jekyllTheme: "Jekyll",
     caseStudySlug: "/projects",
-    media: {
-      type: "image",
-      url: "/urban-traffic.jpg",
-      aspectRatio: "16:9"
-    },
     summary: "Engineered an anomaly detection and policy verification bot designed to automate scholarship eligibility parsing, document fraud detection, and compliance auditing with an interactive Streamlit UI.",
     highlights: [
       "Implemented rule-based consistency validation alongside Scikit-Learn classification algorithms.",
@@ -524,11 +494,6 @@ export const projectsData: ProjectItem[] = [
     docsUrl: "https://lab.deepak-arkz.me/yuva-yodha-hackathon/",
     jekyllTheme: "Slate",
     caseStudySlug: "/projects",
-    media: {
-      type: "image",
-      url: "/urban-traffic.jpg",
-      aspectRatio: "16:9"
-    },
     summary: "Engineered an AI-driven energy and thermal scheduling engine for industrial induction melters. Models temperature ramp profiles and molten metal cooling curves to minimize electrical surge penalties and heat loss during batch cycles.",
     highlights: [
       "Designed predictive control algorithms for the Schneider Electric Yuva Yodha energy innovation track.",
@@ -551,11 +516,6 @@ export const projectsData: ProjectItem[] = [
     docsUrl: "https://lab.deepak-arkz.me/wheeled_robot_ros2/",
     jekyllTheme: "Cayman",
     caseStudySlug: "/projects",
-    media: {
-      type: "image",
-      url: "/urban-traffic.jpg",
-      aspectRatio: "16:9"
-    },
     summary: "Engineered an open-source 4-wheel differential-drive autonomous rover package for ROS 2 Jazzy. Features custom URDF physical modeling, Gazebo friction plugins, and an autonomous behavior finite-state machine (FSM).",
     highlights: [
       "Constructed multi-link collision models and differential drive controllers for complex terrain navigation.",
@@ -578,11 +538,6 @@ export const projectsData: ProjectItem[] = [
     docsUrl: "https://lab.deepak-arkz.me/luminous-pdm-command-center/",
     jekyllTheme: "Cayman",
     caseStudySlug: "/projects",
-    media: {
-      type: "image",
-      url: "/urban-traffic.jpg",
-      aspectRatio: "16:9"
-    },
     summary: "Telemetry command center monitoring capacitor degradation, thermal stress, and voltage harmonics across solar and industrial inverters to trigger automated maintenance before failure.",
     highlights: [
       "Engineered anomaly scoring routines for real-time sensor streams under the BITS Pilani innovation challenge.",
@@ -605,15 +560,49 @@ export const projectsData: ProjectItem[] = [
     docsUrl: "https://lab.deepak-arkz.me/odom_monitor/",
     jekyllTheme: "Jekyll",
     caseStudySlug: "/projects",
-    media: {
-      type: "image",
-      url: "/urban-traffic.jpg",
-      aspectRatio: "16:9"
-    },
     summary: "Zero-copy C++ node monitoring real-time discrepancies between wheel encoder odometry and IMU angular rate integration, broadcasting diagnostic alerts on ROS 2 /diagnostics before localization divergence occurs.",
     highlights: [
       "Critical safety watchdog for autonomous rovers operating on low-friction or loose terrain.",
       "Documented ROS 2 parameters and test vectors at lab.deepak-arkz.me/odom_monitor."
+    ]
+  },
+  {
+    id: "rqt-dotgraph",
+    title: "rqt_dotgraph: ROS 2 DOT Graph Visualization Plugin",
+    subtitle: "ROS 2 Node & RQT GUI Plugin for Real-Time Graphviz Introspection",
+    category: "robotics",
+    featured: false,
+    date: "Dec 2026",
+    stack: ["ROS 2 (Jazzy)", "Python", "C++", "RQT", "Graphviz"],
+    stats: [
+      { label: "Middleware", value: "ROS 2 / RQT" },
+      { label: "Rendering", value: "Live DOT Graphs" }
+    ],
+    githubUrl: "https://github.com/Arkz-Deepak/rqt_dotgraph",
+    summary: "ROS 2 node and RQT plugin for visualizing live DOT graph files, enabling real-time inspection of behavior trees, state machines, and computation graphs.",
+    highlights: [
+      "Streams DOT graph topics directly into the ROS 2 RQT desktop workspace.",
+      "Supports live graph topology updates for debugging autonomous navigation and FSM pipelines."
+    ]
+  },
+  {
+    id: "kaggle-s6e11-ccfraud",
+    title: "Kaggle S6E11: Credit Card Fraud Detection (Top 10%)",
+    subtitle: "High-Compute GPU Tabular Ensembling — Private LB 0.94929",
+    category: "ai-vision",
+    featured: false,
+    date: "Dec 2026",
+    competition: "Kaggle Playground Series S6E11",
+    stack: ["Python", "LightGBM", "XGBoost", "CatBoost", "PyTorch", "CUDA"],
+    stats: [
+      { label: "Private LB", value: "0.94929 (Top 10%)" },
+      { label: "Pipeline", value: "GPU GBDT Ensemble" }
+    ],
+    githubUrl: "https://github.com/Arkz-Deepak/kaggle-s6e11-ccfraud",
+    summary: "Ground-up GPU-accelerated tabular modeling pipeline for Kaggle Playground Series S6E11 (Credit Card Fraud Detection), achieving a 0.94929 Private Leaderboard score and Top 10% finish.",
+    highlights: [
+      "Engineered imbalanced-class feature interactions and out-of-fold probability calibration.",
+      "Ranked in the Top 10% on the final Private Leaderboard (0.94929)."
     ]
   }
 ];

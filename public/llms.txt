@@ -1,0 +1,22 @@
+# Deepak R (Robotics and Automation Engineer)
+> Official Portfolio: https://www.deepak-arkz.me
+> Master 1-Page Resume (PDF): https://www.deepak-arkz.me/resume.pdf
+> 2-Page Academic CV (PDF): https://www.deepak-arkz.me/Deepak_R_Academic_CV.pdf
+
+## Summary
+Pre-final year B.E. Robotics and Automation undergraduate at Dhaanish Ahmed College of Engineering (Anna University, Chennai), GPA 9.35/10.0 (Rank 1). Specializes in Physical AI, physics-based robot simulation (MuJoCo, ROS 2 Jazzy, Gazebo), edge-constrained ML systems, and computer vision.
+
+## Contact & Profiles
+- Email: 24deepakrobo099@dhaanishcollege.in / deepak121289@outlook.com
+- GitHub: https://github.com/Arkz-Deepak
+- LinkedIn: https://www.linkedin.com/in/robotics-deepak/
+- ORCID: https://orcid.org/0009-0000-2500-9093
+- Hugging Face: https://huggingface.co/Arkz121
+
+## Key Research & Projects
+- **6-DOF Robotic Manipulator**: 10-link CAD assembly & MuJoCo 500 Hz digital twin + ROS 2 URDF/Xacro.
+- **NeuroCode (PyPI: neurocode-ai v1.4.0)**: Neuro-symbolic Code Property Graph slicer & MCP server (0 OOMs on 4GB VRAM, 100% recall on RepoBench-R).
+- **AURA (IEEE TITS Under Review / Zenodo DOI: 10.5281/zenodo.20265628)**: Semi-Markov RL urban traffic signal control (42% faster queue dissipation).
+- **WeldGuard-AI & AutoTwin-AI**: Real-time GMAW welding vision surveillance & OptiX synthetic CAD weld defect detection (<42 ms).
+- **rqt_dotgraph**: ROS 2 node and RQT plugin for live DOT graph visualization.
+- **Kaggle Competitions**: Top 100 (Rank #72), ARC Prize 2026 (NeuroARC, 510 FPS), Name That LLM (124+ runs), GGA Async VLM Agent, S6E11 Fraud Detection (Top 10%, 0.94929).

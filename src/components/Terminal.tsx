@@ -301,14 +301,14 @@ export default function Terminal() {
       </div>
 
       {/* Console Display */}
-      <div className="flex-1 p-4 overflow-y-auto text-xs md:text-sm font-mono space-y-1 bg-slate-950 text-cyan-300 dark:bg-transparent">
+      <div className="flex-1 p-4 overflow-y-auto text-xs md:text-sm font-mono space-y-1 bg-slate-50 text-slate-800 dark:bg-zinc-950 dark:text-emerald-300 transition-colors duration-300">
         {history.map((line, i) => (
-          <div key={i} className={line.type === 'input' ? 'text-amber-400 font-bold' : 'text-cyan-300 leading-relaxed'}>
+          <div key={i} className={line.type === 'input' ? 'text-amber-700 dark:text-amber-400 font-bold' : 'text-slate-800 dark:text-emerald-300 leading-relaxed'}>
             {line.text}
           </div>
         ))}
         {isTyping && (
-          <div className="text-emerald-400 animate-pulse text-xs font-mono">
+          <div className="text-emerald-700 dark:text-emerald-400 animate-pulse text-xs font-mono">
             [ PROCESSING DIRECTIVE STREAM... ]
           </div>
         )}
@@ -316,14 +316,14 @@ export default function Terminal() {
       </div>
 
       {/* Command Input Bar */}
-      <form onSubmit={handleCommandSubmit} className="p-3 border-t border-slate-200 dark:border-cyan-500/30 flex items-center bg-slate-900 dark:bg-black/80 gap-2">
-        <span className="text-cyan-400 font-bold">{'>'}</span>
+      <form onSubmit={handleCommandSubmit} className="p-3 border-t border-slate-200 dark:border-zinc-800 flex items-center bg-white dark:bg-zinc-900 gap-2 transition-colors duration-300">
+        <span className="text-emerald-700 dark:text-emerald-400 font-bold">{'>'}</span>
         <input
           type="text"
           value={input}
           onChange={(e) => setInput(e.target.value)}
           disabled={isTyping}
-          className="bg-transparent border-none outline-none text-cyan-300 text-base sm:text-xs md:text-sm flex-1 placeholder-cyan-700 font-mono"
+          className="bg-transparent border-none outline-none text-slate-900 dark:text-emerald-300 text-base sm:text-xs md:text-sm flex-1 placeholder-slate-400 dark:placeholder-zinc-500 font-mono"
           placeholder="TYPE DIRECTIVE (e.g., 'help', 'easteregg', 'whoami')..."
           autoComplete="off"
           spellCheck="false"
@@ -331,22 +331,22 @@ export default function Terminal() {
         <button
           type="submit"
           disabled={isTyping || !input.trim()}
-          className="px-3 py-1 bg-blue-600 hover:bg-blue-700 text-white dark:bg-cyan-500/20 dark:border dark:border-cyan-400 dark:text-cyan-300 dark:hover:bg-cyan-400 dark:hover:text-black font-orbitron text-xs font-bold rounded transition-colors disabled:opacity-50"
+          className="px-3 py-1 bg-slate-900 hover:bg-slate-800 text-white dark:bg-emerald-500/20 dark:border dark:border-emerald-400 dark:text-emerald-300 dark:hover:bg-emerald-400 dark:hover:text-black font-orbitron text-xs font-bold rounded transition-colors disabled:opacity-50"
         >
           EXECUTE
         </button>
       </form>
 
       {/* Interactive Command Suggestion Bar */}
-      <div className="px-3 py-1.5 bg-slate-950 border-t border-slate-800 text-[10px] font-mono text-slate-400 flex items-center justify-between flex-wrap gap-1">
-        <span className="text-cyan-400/90 font-semibold">💡 DIRECTIVES & SECRETS:</span>
+      <div className="px-3 py-1.5 bg-slate-100 dark:bg-zinc-950 border-t border-slate-200 dark:border-zinc-800 text-[10px] font-mono text-slate-600 dark:text-zinc-400 flex items-center justify-between flex-wrap gap-1 transition-colors duration-300">
+        <span className="text-slate-700 dark:text-emerald-400 font-semibold">💡 DIRECTIVES & SECRETS:</span>
         <div className="flex gap-1.5 flex-wrap">
           {['help', 'whoami', 'projects', 'docs', 'easteregg', 'matrix', 'clear'].map((hint) => (
             <button
               key={hint}
               type="button"
               onClick={() => setInput(hint)}
-              className="text-[10px] px-1.5 py-0.5 rounded bg-slate-900 border border-slate-700 hover:border-cyan-400 hover:text-cyan-300 transition-colors"
+              className="text-[10px] px-1.5 py-0.5 rounded bg-white dark:bg-zinc-900 border border-slate-300 dark:border-zinc-700 hover:border-slate-500 dark:hover:border-emerald-400 hover:text-slate-900 dark:hover:text-emerald-300 transition-colors"
             >
               {hint}
             </button>

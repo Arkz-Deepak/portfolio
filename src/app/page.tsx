@@ -6,6 +6,7 @@ import Link from 'next/link'
 import { useTheme } from '@/components/ThemeProvider'
 import { profileData } from '@/data/profile'
 import { experienceData } from '@/data/experience'
+import linkedinPosts from '@/data/linkedin.json'
 import { certificationsData } from '@/data/certifications'
 import FeaturedProjects from '@/components/FeaturedProjects'
 import ResearchSection from '@/components/ResearchSection'
@@ -299,16 +300,21 @@ export default function Home() {
             <div className="h-1 w-24 mx-auto mt-3 rounded-full bg-blue-600 dark:bg-cyan-400 dark:shadow-[0_0_10px_#00f0ff]" />
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 font-space">
-            {experienceData.map((exp, idx) => (
-              <motion.div
-                key={exp.id}
-                initial={{ opacity: 0, y: 15 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.4, delay: idx * 0.1 }}
-                className="border p-6 rounded-2xl backdrop-blur-md flex flex-col justify-between transition-all duration-300 bg-white border-slate-200 shadow-md hover:shadow-xl dark:bg-gray-900/60 dark:border-cyan-500/30 dark:hover:border-cyan-400"
-              >
+          <div className="relative font-space max-w-4xl mx-auto">
+            {/* Vertical Timeline Spine */}
+            <div className="hidden md:block absolute left-5 top-4 bottom-4 w-0.5 bg-gradient-to-b from-blue-600 via-cyan-400 to-emerald-500 opacity-40" />
+            <div className="flex flex-col gap-6">
+              {experienceData.map((exp, idx) => (
+                <motion.div
+                  key={exp.id}
+                  initial={{ opacity: 0, y: 36, scale: 0.96 }}
+                  whileInView={{ opacity: 1, y: 0, scale: 1 }}
+                  viewport={{ once: true, amount: 0.15 }}
+                  transition={{ duration: 0.45, delay: idx * 0.06 }}
+                  className="relative md:pl-14"
+                >
+                  <div className="hidden md:flex absolute left-3 top-6 w-4 h-4 rounded-full bg-blue-600 dark:bg-cyan-400 border-4 border-white dark:border-slate-950 shadow-md z-10" />
+                  <div className="border p-4 sm:p-6 rounded-2xl backdrop-blur-md flex flex-col transition-all duration-300 bg-white border-slate-200 shadow-md hover:shadow-xl dark:bg-gray-900/60 dark:border-cyan-500/30 dark:hover:border-cyan-400">
                 <div>
                   <div className="flex justify-between items-center mb-2 flex-wrap gap-1.5">
                     <span className="text-[10px] font-orbitron font-bold text-amber-700 dark:text-cyan-400">
@@ -348,9 +354,11 @@ export default function Home() {
                       {tech}
                     </span>
                   ))}
-                </div>
-              </motion.div>
-            ))}
+                  </div>
+                  </div>
+                </motion.div>
+              ))}
+            </div>
           </div>
         </div>
       </section>
@@ -483,53 +491,31 @@ export default function Home() {
                 </div>
 
                 <div className="space-y-4 overflow-y-auto max-h-[520px] pr-1">
-                  <div className="border border-slate-200 dark:border-slate-800 rounded-xl overflow-hidden bg-slate-50 dark:bg-black/30">
-                    <div className="px-3.5 py-2 bg-slate-100 dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between text-xs">
-                      <span className="font-orbitron font-bold text-slate-800 dark:text-cyan-300 text-[11px]">
-                        ROS 2 INDUSTRIAL PROGRAM — KARTHIKESH ROBOTICS
-                      </span>
-                      <a 
-                        href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7487740372673232896" 
-                        target="_blank" 
-                        rel="noopener noreferrer"
-                        className="text-[10px] font-mono font-bold text-blue-700 hover:text-blue-900 dark:text-cyan-400 dark:hover:text-cyan-200 flex items-center gap-1"
-                      >
-                        <span>VIEW ON LINKEDIN</span>
-                        <span>↗</span>
-                      </a>
+                  {linkedinPosts.map((post) => (
+                    <div key={post.urn} className="border border-slate-200 dark:border-slate-800 rounded-xl overflow-hidden bg-slate-50 dark:bg-black/30">
+                      <div className="px-3.5 py-2 bg-slate-100 dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between text-xs gap-2">
+                        <span className="font-orbitron font-bold text-slate-800 dark:text-cyan-300 text-[11px] truncate">
+                          {post.title}
+                        </span>
+                        <a
+                          href={`https://www.linkedin.com/feed/update/${post.urn}`}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-[10px] font-mono font-bold text-blue-700 hover:text-blue-900 dark:text-cyan-400 dark:hover:text-cyan-200 flex items-center gap-1 shrink-0"
+                        >
+                          <span>VIEW ON LINKEDIN</span>
+                          <span>↗</span>
+                        </a>
+                      </div>
+                      <iframe
+                        src={`https://www.linkedin.com/embed/feed/update/${post.urn}`}
+                        className="w-full h-[400px] border-none bg-white/5"
+                        frameBorder="0"
+                        allowFullScreen
+                        title={post.title}
+                      />
                     </div>
-                    <iframe 
-                      src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7487740372673232896" 
-                      className="w-full h-[400px] border-none bg-white/5" 
-                      frameBorder="0" 
-                      allowFullScreen 
-                      title="20-Day ROS 2 Training Post"
-                    />
-                  </div>
-
-                  <div className="border border-slate-200 dark:border-slate-800 rounded-xl overflow-hidden bg-slate-50 dark:bg-black/30">
-                    <div className="px-3.5 py-2 bg-slate-100 dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between text-xs">
-                      <span className="font-orbitron font-bold text-slate-800 dark:text-cyan-300 text-[11px]">
-                        DEFTECH BHARAT 2026 — BENGALURU DEFENSE EXPO
-                      </span>
-                      <a 
-                        href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7464295823774736384" 
-                        target="_blank" 
-                        rel="noopener noreferrer"
-                        className="text-[10px] font-mono font-bold text-blue-700 hover:text-blue-900 dark:text-cyan-400 dark:hover:text-cyan-200 flex items-center gap-1"
-                      >
-                        <span>VIEW ON LINKEDIN</span>
-                        <span>↗</span>
-                      </a>
-                    </div>
-                    <iframe 
-                      src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7464295823774736384" 
-                      className="w-full h-[400px] border-none bg-white/5" 
-                      frameBorder="0" 
-                      allowFullScreen 
-                      title="DEFTECH Bharat Defense Expo Post"
-                    />
-                  </div>
+                  ))}
                 </div>
               </div>
             </div>

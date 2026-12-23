@@ -1,0 +1,53 @@
+name: Auto-Update LinkedIn Posts
+
+on:
+  repository_dispatch:
+    types: [linkedin_post]
+  workflow_dispatch:
+    inputs:
+      title:
+        description: 'Post title or milestone label'
+        required: true
+      urn:
+        description: 'LinkedIn URN (e.g. urn:li:ugcPost:7487740372673232896)'
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  update-linkedin:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Prepend latest LinkedIn post to src/data/linkedin.json
+        env:
+          POST_TITLE: ${{ github.event.inputs.title || github.event.client_payload.title }}
+          POST_URN: ${{ github.event.inputs.urn || github.event.client_payload.urn }}
+        run: |
+          python3 -c '
+          import json, os
+          title = os.environ["POST_TITLE"].strip()
+          urn = os.environ["POST_URN"].strip()
+          path = "src/data/linkedin.json"
+          with open(path, "r") as f:
+              posts = json.load(f)
+          posts = [p for p in posts if p.get("urn") != urn]
+          posts.insert(0, {"title": title.upper(), "urn": urn})
+          posts = posts[:4]
+          with open(path, "w") as f:
+              json.dump(posts, f, indent=2)
+              f.write("\n")
+          '
+
+      - name: Commit and push updated LinkedIn feed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add src/data/linkedin.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(linkedin): auto-update latest LinkedIn post"
+            git push
+          fi

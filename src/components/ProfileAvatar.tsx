@@ -10,7 +10,7 @@ interface ProfileAvatarProps {
 
 export default function ProfileAvatar({
   className = "w-full h-full object-cover",
-  alt = profileData.name,
+  alt = `${profileData.name} — Robotics and Automation Engineer`,
   priority = false
 }: ProfileAvatarProps) {
   // Source fallback chain: 1. GitHub local asset -> 2. Google Drive CDN -> 3. Legacy profile.jpg

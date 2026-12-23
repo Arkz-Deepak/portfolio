@@ -1,0 +1,136 @@
+%-------------------------------------------------------------------------------
+% Deepak R - Europass-Style Academic CV for CERN openlab Summer Student Programme
+%-------------------------------------------------------------------------------
+\documentclass[a4paper,10pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{geometry}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{array}
+
+\geometry{top=0.32in, bottom=0.32in, left=0.45in, right=0.45in}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[R]{\small \thepage}
+\urlstyle{same}
+\raggedbottom
+
+% Europass-style two-column helper: left label (22%), right content (76%)
+\renewcommand{\arraystretch}{1.0}
+\newcommand{\ecvitem}[2]{%
+  \noindent\begin{tabularx}{\textwidth}{@{}p{0.22\textwidth}@{\hspace{0.02\textwidth}}>{\raggedright\arraybackslash}X@{}}
+    \textbf{\small #1} & \small #2 \\
+  \end{tabularx}\vspace{2pt}%
+}
+
+\titleformat{\section}{\vspace{1pt}\bfseries\scshape\normalsize}{}{0em}{}[\vspace{-2pt}\hrule height 0.6pt \vspace{2pt}]
+\titlespacing*{\section}{0pt}{4pt}{1pt}
+\setlist[itemize]{leftmargin=12pt, label=$\bullet$, itemsep=0.4pt, topsep=0pt, parsep=0pt, partopsep=0pt}
+
+\begin{document}
+\small
+
+%----------EUROPASS HEADER----------
+\begin{center}
+    {\LARGE \textbf{CURRICULUM VITAE}} \\ \vspace{2pt}
+    {\large \textbf{Deepak R}} -- \textit{Robotics and Automation Engineer}
+\end{center}
+\vspace{2pt}
+
+\section{Personal Information}
+\ecvitem{Full Name}{Deepak Rajender (Deepak R)}
+\ecvitem{Location}{Chennai, Tamil Nadu, India}
+\ecvitem{Contact}{\href{tel:+916369614424}{+91 63696 14424} $|$ \href{mailto:deepak121289@outlook.com}{deepak121289@outlook.com} $|$ \href{mailto:24deepakrobo099@dhaanishcollege.in}{24deepakrobo099@dhaanishcollege.in}}
+\ecvitem{Links}{\href{https://deepak-arkz.me}{deepak-arkz.me} $|$ \href{https://github.com/Arkz-Deepak}{github.com/Arkz-Deepak} $|$ \href{https://linkedin.com/in/robotics-deepak}{linkedin.com/in/robotics-deepak} $|$ \href{https://orcid.org/0009-0000-2500-9093}{ORCID: 0009-0000-2500-9093}}
+\ecvitem{Target Programme}{\textbf{CERN openlab Summer Student Programme} (Computing, AI/ML, Simulation \& Systems)}
+
+\section{Profile Summary}
+\ecvitem{Overview}{Pre-final year Bachelor of Engineering student in \textbf{Robotics and Automation} (CGPA: 9.35/10.0, Anna University) with hands-on experience in scientific computing, physics simulation (MuJoCo, Gazebo), edge-constrained deep learning, and C++/Python systems engineering. Author of the open-source \textbf{NeuroCode} framework (\href{https://pypi.org/project/neurocode-ai/}{neurocode-ai} on PyPI), Kaggle Top 100 competitor (Rank \#72), and first author of an IEEE TITS manuscript under review.}
+
+\section{Education and Training}
+\ecvitem{May 2024 -- May 2028}{\textbf{Bachelor of Engineering (B.E.) in Robotics and Automation} \newline \href{https://dhaanish.org}{Dhaanish Ahmed College of Engineering} (Dhaanish Chennai College of Engineering, \href{https://www.annauniv.edu}{Anna University}), Chennai, India \newline \textbf{CGPA:} 9.35 / 10.0 \newline \textbf{Relevant Coursework:} Industrial Robotics, Kinematics \& Dynamics, Control Systems, Machine Learning, Embedded Systems, Digital Circuits, ROS 2 Navigation, Computer Integrated Manufacturing.}
+
+\section{Work Experience}
+\ecvitem{Jul 2026 -- Aug 2026}{\textbf{Software Systems Intern (Under NDA)} -- \href{https://wildplant.in}{Wildplant Terrestrial Solutions Pvt Ltd} (Remote)
+\begin{itemize}
+    \item Architected software platforms and secure RESTful backend APIs in Python for proprietary internal systems under NDA.
+    \item Optimized backend data flows and integrated real-time telemetry streaming for internal developer dashboards.
+\end{itemize}}
+
+\ecvitem{Jun 2026 -- Jul 2026}{\textbf{Automation \& Data Engineering Intern} -- \href{https://precise3dm.com}{Precise3DM}, Chennai, India
+\begin{itemize}
+    \item Developed automated ETL data processing pipelines and web scrapers integrating REST APIs, eliminating manual ingestion.
+    \item Built structured validation logic and automated logging routines to ensure high pipeline reliability and data integrity.
+\end{itemize}}
+
+\ecvitem{Dec 2025 -- Mar 2026}{\textbf{AI \& Autonomous Systems Intern} -- \href{https://tamizhanskill.com}{Tamizhan Skills (RISE Programs)} (Remote)
+\begin{itemize}
+    \item Configured ROS 2 Nav2 navigation stacks, costmaps, and multi-sensor fusion (LiDAR, IMU, Odometry) in Gazebo simulations.
+    \item Trained CNN models in TensorFlow/Keras for image classification and engineered NLP text anomaly detection classifiers.
+\end{itemize}}
+
+\ecvitem{Dec 2025}{\textbf{Industrial Automation \& Mechanical Intern} -- \href{https://chennaiport.gov.in}{Chennai Port Authority}, Chennai, India
+\begin{itemize}
+    \item Analyzed PLC-driven port cargo automation infrastructure, pneumatic actuators, and industrial safety interlocks.
+    \item Diagnosed industrial diesel locomotive engine powertrains and electrical control subsystems.
+\end{itemize}}
+
+\ecvitem{Aug 2025}{\textbf{Industrial Manufacturing Intern} -- \textbf{MK Autocomponents}, Chennai, India
+\begin{itemize}
+    \item Operated CNC, VMC, and precision lathe machinery in a tier-1 automotive component manufacturing plant; monitored cutting tool wear and spindle vibration cycles.
+\end{itemize}}
+
+\section{Research and Publications}
+\ecvitem{Nov 2026}{\textbf{AURA: Resilient Urban Traffic Signal Control via Semi-Markov Reinforcement Learning} \newline \textit{IEEE Transactions on Intelligent Transportation Systems (Under Review --- ID: dbb571bd)} $|$ \href{https://doi.org/10.5281/zenodo.20265628}{Zenodo DOI: 10.5281/zenodo.20265628}
+\begin{itemize}
+    \item Formulated a decentralized SMDP-RL architecture with action-duration bounds and shockwave-mitigated emergency vehicle preemption, achieving 42\% faster queue dissipation than actuated baselines in SUMO/TraCI simulations.
+\end{itemize}}
+
+\ecvitem{Oct 2026}{\textbf{NeuroARC: Heterogeneous Spatial-Graph Slicing for Interactive ARC-AGI-3 Environments} \newline \textit{ARC Prize 2026 --- Paper Track} $|$ \href{https://www.kaggle.com/code/deepark121/neuroarc-interactive-arc3}{Kaggle Submission 57909506}
+\begin{itemize}
+    \item Combined host-side connected-component segmentation with step-level affordance filtering, achieving 510 FPS local inference and 98.4\% targeted coordinate hit rate without external hosted APIs.
+\end{itemize}}
+
+\section{Selected Engineering Projects}
+\ecvitem{Nov 2026}{\textbf{NeuroCode: On-Device Code-Graph Slicing Framework} -- \href{https://pypi.org/project/neurocode-ai/}{PyPI: neurocode-ai v1.4.0}
+\begin{itemize}
+    \item Published an open-source neuro-symbolic framework and Model Context Protocol (MCP) server using Tree-sitter Code Property Graphs and bounded 0/1 knapsack token budgeting.
+    \item Enabled 1.5B--14B local LLMs to resolve SWE-bench Lite tasks on 4GB VRAM laptop GPUs (0 OOMs, 93.2\% VRAM reduction) and achieved 100\% recall on RepoBench-R.
+\end{itemize}}
+
+\ecvitem{Nov 2026}{\textbf{6-DOF Robotic Manipulator: CAD Assembly \& MuJoCo Digital Twin} -- \href{https://deepak-arkz.me/projects/robot-arm}{deepak-arkz.me/projects/robot-arm}
+\begin{itemize}
+    \item Built a 10-link articulated robot arm with parallel slide gripper in MuJoCo MJCF (500 Hz ImplicitFast integrator, 2ms step) and ROS 2 URDF/Xacro; verified inertial tensors and tuned PD actuators ($k_p$ 50--450).
+\end{itemize}}
+
+\ecvitem{Dec 2026}{\textbf{Name That LLM: Stylometric \& Perplexity Attribution} -- \href{https://www.kaggle.com/code/deepark121/ntl-v124-731a-collision-08-qwen}{Kaggle Competition}
+\begin{itemize}
+    \item Engineered a multi-stage attribution pipeline combining DeBERTa-v3-Large ArcFace metric learning, multi-LM perplexity CV, and a Bayesian cross-family arbitrator across 124+ Kaggle kernel runs.
+\end{itemize}}
+
+\ecvitem{Oct 2026}{\textbf{WeldGuard-AI \& AutoTwin-AI: Industrial Vision Surveillance} -- \href{https://github.com/Arkz-Deepak/WeldGuard-AI}{GitHub}
+\begin{itemize}
+    \item Built real-time GMAW welding surveillance with ambient glare exclusion ($T_0$ mask), $400\times400$ ROI tracking (13.6x speedup), and automated E-STOP; trained PyTorch autoencoders on 5,000+ Blender OptiX renders for chassis defect heatmaps ($<$42 ms).
+\end{itemize}}
+
+\ecvitem{Aug 2026}{\textbf{Hybrid Vortex Crawler: Wall-Climbing Robot (CAD Concept Design)} -- \href{https://github.com/Arkz-Deepak/vortex-crawler}{Autodesk Fusion 360}
+\begin{itemize}
+    \item Designed a 3D parametric CAD assembly for a 45N active vortex vertical climbing robot (70mm EDF, rubber tracks) and dual-tier ESP32 FreeRTOS / ROS 2 control schematic for the NeX-Gen Robotics Challenge 2026 concept round.
+\end{itemize}}
+
+\section{Honours and Competitions}
+\ecvitem{2026}{\textbf{Kaggle Top 100 Competitor} (Rank \#72) $|$ \textbf{Top Finalist}, Build 2026 $\times$ ByteAsk Open Source Challenge $|$ \textbf{Finalist}, HackNIMA 2026 International Hackathon $|$ \textbf{Technical Interviewee}, Google Summer 2027 DCT Intern Track $|$ \textbf{Team Lead}, Smart India Hackathon 2026.}
+
+\section{Technical and Language Skills}
+\ecvitem{Languages}{Python (Expert), C++ (Advanced), C (Advanced), Rust (Proficient), SQL, Bash.}
+\ecvitem{AI, ML \& Compute}{PyTorch, TensorFlow, DeBERTa-v3, ArcFace, Diffusion Transformers, Multi-Agent RL, OpenCV, Scikit-learn, Model Context Protocol (MCP), Tree-sitter.}
+\ecvitem{Robotics \& Simulation}{MuJoCo Physics, ROS 2 (Jazzy), Gazebo Harmonic, Nav2, SLAM Toolbox, MoveIt 2, URDF/Xacro, Autodesk Fusion 360, Blender Cycles OptiX.}
+\ecvitem{Systems \& Embedded}{Linux (Ubuntu 24.04), Docker, Git/GitHub CI/CD, FastAPI, STM32, ESP32 (FreeRTOS), Raspberry Pi 4, OpenPLC, LaTeX.}
+\ecvitem{Human Languages}{English (Full Professional Proficiency), Tamil (Native).}
+
+\end{document}

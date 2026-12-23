@@ -9,16 +9,16 @@ import RobotViewer from '@/components/RobotViewer'
 export default function FeaturedProjects() {
   return (
     <div className="w-full max-w-7xl mx-auto flex flex-col gap-8">
-      {/* Flagship Hero Projects */}
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+      {/* Flagship Hero Projects (Masonry prevents empty stretched gaps when cards lack images) */}
+      <div className="columns-1 lg:columns-2 gap-6 space-y-6">
         {projectsData.slice(0, 4).map((project, idx) => (
           <motion.div
             key={project.id}
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.5, delay: idx * 0.1 }}
-            className="border-2 p-6 md:p-7 rounded-2xl backdrop-blur-md flex flex-col justify-between transition-all duration-300 bg-white border-slate-300 shadow-lg hover:shadow-2xl dark:bg-gray-900/70 dark:border-cyan-500/40 dark:hover:border-cyan-400"
+            transition={{ duration: 0.45, delay: idx * 0.08 }}
+            className="break-inside-avoid border-2 p-4 sm:p-6 md:p-7 rounded-2xl backdrop-blur-md flex flex-col transition-all duration-300 bg-white border-slate-300 shadow-lg hover:shadow-2xl dark:bg-gray-900/70 dark:border-cyan-500/40 dark:hover:border-cyan-400"
           >
             <div>
               {/* Category & Status */}
@@ -222,15 +222,15 @@ export default function FeaturedProjects() {
       </div>
 
       {/* Additional Key Projects */}
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div className="columns-1 md:columns-2 lg:columns-3 gap-6 space-y-6">
         {projectsData.slice(4).map((project, idx) => (
           <motion.div
             key={project.id}
             initial={{ opacity: 0, y: 15 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.4, delay: idx * 0.1 }}
-            className="border p-5 rounded-2xl backdrop-blur-md flex flex-col justify-between bg-white border-slate-200 shadow-md hover:shadow-xl dark:bg-gray-900/60 dark:border-cyan-500/30 dark:hover:border-cyan-400"
+            transition={{ duration: 0.4, delay: idx * 0.06 }}
+            className="break-inside-avoid border p-4 sm:p-5 rounded-2xl backdrop-blur-md flex flex-col bg-white border-slate-200 shadow-md hover:shadow-xl dark:bg-gray-900/60 dark:border-cyan-500/30 dark:hover:border-cyan-400"
           >
             <div>
               <div className="flex justify-between items-center mb-2">
