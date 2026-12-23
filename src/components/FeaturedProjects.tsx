@@ -9,8 +9,8 @@ import RobotViewer from '@/components/RobotViewer'
 export default function FeaturedProjects() {
   return (
     <div className="w-full max-w-7xl mx-auto flex flex-col gap-8">
-      {/* Flagship Hero Projects (Masonry prevents empty stretched gaps when cards lack images) */}
-      <div className="columns-1 lg:columns-2 gap-6 space-y-6">
+      {/* Flagship Hero Projects (Uniform 2-Column Grid) */}
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 items-stretch">
         {projectsData.slice(0, 4).map((project, idx) => (
           <motion.div
             key={project.id}
@@ -18,7 +18,7 @@ export default function FeaturedProjects() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.45, delay: idx * 0.08 }}
-            className="break-inside-avoid border-2 p-4 sm:p-6 md:p-7 rounded-2xl backdrop-blur-md flex flex-col transition-all duration-300 bg-white border-slate-300 shadow-lg hover:shadow-2xl dark:bg-gray-900/70 dark:border-cyan-500/40 dark:hover:border-cyan-400"
+            className="h-full border-2 p-5 sm:p-6 rounded-2xl backdrop-blur-md flex flex-col justify-between transition-all duration-300 bg-white border-slate-300 shadow-lg hover:shadow-2xl dark:bg-gray-900/70 dark:border-cyan-500/40 dark:hover:border-cyan-400"
           >
             <div>
               {/* Category & Status */}
@@ -221,16 +221,20 @@ export default function FeaturedProjects() {
         ))}
       </div>
 
-      {/* Additional Key Projects */}
-      <div className="columns-1 md:columns-2 lg:columns-3 gap-6 space-y-6">
-        {projectsData.slice(4).map((project, idx) => (
+      {/* Additional Key Projects (2 per row, 3rd/last odd card centered) */}
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch">
+        {projectsData.slice(4).map((project, idx, arr) => {
+          const isLastOdd = arr.length % 2 === 1 && idx === arr.length - 1
+          return (
           <motion.div
             key={project.id}
             initial={{ opacity: 0, y: 15 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.4, delay: idx * 0.06 }}
-            className="break-inside-avoid border p-4 sm:p-5 rounded-2xl backdrop-blur-md flex flex-col bg-white border-slate-200 shadow-md hover:shadow-xl dark:bg-gray-900/60 dark:border-cyan-500/30 dark:hover:border-cyan-400"
+            transition={{ duration: 0.4, delay: idx * 0.05 }}
+            className={`h-full border p-5 rounded-2xl backdrop-blur-md flex flex-col justify-between bg-white border-slate-200 shadow-md hover:shadow-xl dark:bg-gray-900/60 dark:border-cyan-500/30 dark:hover:border-cyan-400 ${
+              isLastOdd ? 'md:col-span-2 md:max-w-[calc(50%-0.75rem)] md:mx-auto md:w-full' : ''
+            }`}
           >
             <div>
               <div className="flex justify-between items-center mb-2">
@@ -316,7 +320,8 @@ export default function FeaturedProjects() {
               </div>
             </div>
           </motion.div>
-        ))}
+          )
+        })}
       </div>
     </div>
   )

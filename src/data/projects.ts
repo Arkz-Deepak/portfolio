@@ -104,67 +104,9 @@ export const projectsData: ProjectItem[] = [
       Controller --> Motion["Sinusoidal Multi-Joint Trajectory Execution"]`
   },
   {
-    id: "name-that-llm",
-    title: "Name That LLM: Stylometric & Perplexity Model Attribution",
-    subtitle: "Kaggle Competition — Multi-LM Perplexity, DeBERTa-v3 ArcFace & Cross-Family Arbitrator",
-    category: "ai-vision",
-    featured: true,
-    date: "Dec 2026",
-    competition: "Kaggle Competition (Name That LLM)",
-    stack: [
-      "PyTorch",
-      "DeBERTa-v3-Large",
-      "ArcFace Metric Learning",
-      "Qwen / GLM Perplexity",
-      "Bayesian Ensembling",
-      "Kaggle"
-    ],
-    stats: [
-      { label: "Architecture", value: "DeBERTa + ArcFace" },
-      { label: "Calibration", value: "Multi-LM Perplexity" },
-      { label: "Iterations", value: "124+ Kernel Runs" },
-      { label: "Ensemble", value: "Bayesian Arbitrator" }
-    ],
-    demoUrl: "https://www.kaggle.com/code/deepark121/ntl-v124-731a-collision-08-qwen",
-    summary: "Engineered a multi-stage LLM attribution pipeline for the Kaggle Name That LLM competition, combining DeBERTa-v3-Large metric learning (ArcFace), multi-LM log-likelihood/perplexity features, and a Bayesian cross-family bleed arbitrator across 124+ iterative Kaggle kernel experiments.",
-    highlights: [
-      "Trained DeBERTa-v3-Large with ArcFace angular margin loss for fine-grained stylometric embedding separation.",
-      "Built multi-LM perplexity CV pipelines and soft-invariant collision resolvers across sibling model families.",
-      "Integrated length-aware Bayesian priors and hierarchical soft ensembling for robust leaderboard generalization."
-    ]
-  },
-  {
-    id: "gga-async-vlm-agent",
-    title: "GGA Async VLM Agent: Asynchronous Vision-Language Game Agent",
-    subtitle: "Kaggle Competition — Non-Blocking VLM Reasoning & Action Execution Loop",
-    category: "ai-vision",
-    featured: true,
-    date: "Dec 2026",
-    competition: "Kaggle Game Agent Challenge",
-    stack: [
-      "Python",
-      "Vision-Language Models",
-      "AsyncIO",
-      "POMDP Control",
-      "Kaggle"
-    ],
-    stats: [
-      { label: "Execution", value: "Async Non-Blocking" },
-      { label: "Modality", value: "Vision-Language (VLM)" },
-      { label: "Target", value: "Interactive Environments" },
-      { label: "Platform", value: "Kaggle Kernels" }
-    ],
-    demoUrl: "https://www.kaggle.com/code/deepark121/gga-async-vlm-agent",
-    summary: "Developed an asynchronous Vision-Language Model (VLM) game agent for interactive Kaggle agent environments, decoupling visual state perception from real-time action dispatch to prevent inference bottlenecks.",
-    highlights: [
-      "Decoupled VLM reasoning from environment stepping using an asynchronous execution pipeline.",
-      "Designed structured state-action prompting for real-time interactive decision making."
-    ]
-  },
-  {
     id: "neurocode-ai",
     title: "NeuroCode: On-Device Code-Graph Slicing Framework",
-    subtitle: "Heterogeneous Neuro-Symbolic Model Context Protocol (MCP) Server (PyPI v1.4.0 & Open Technical Report)",
+    subtitle: "Heterogeneous Neuro-Symbolic Model Context Protocol (MCP) Server (PyPI v1.3.0 & Open Technical Report)",
     category: "fullstack",
     featured: true,
     date: "Nov 2026",
@@ -180,7 +122,7 @@ export const projectsData: ProjectItem[] = [
     ],
     stats: [
       { label: "Architecture", value: "MCP / Tree-sitter" },
-      { label: "PyPI Package", value: "neurocode-ai v1.4.0" },
+      { label: "PyPI Package", value: "neurocode-ai v1.3.0" },
       { label: "SWE-bench Lite", value: "41.4% Valid / 0 OOMs" },
       { label: "RepoBench-R", value: "100% Recall @ 428 Tokens" }
     ],
@@ -204,57 +146,6 @@ export const projectsData: ProjectItem[] = [
       Knapsack -->|Bounded Subtrees (B <= 1200 Tokens)| GPU["Device GPU: Local LLM Synthesis"]
       GPU --> Diff["SEARCH/REPLACE Diffs"]
       Diff --> Patch["Deterministic Patch Verification"]`
-  },
-  {
-    id: "hybrid-vortex-crawler",
-    title: "Hybrid Vortex Crawler: Multi-Surface Wall-Climbing Robot (CAD Concept)",
-    subtitle: "Multi-Surface Vertical Scaling & NDE Payload Delivery (NeX-Gen Robotics Challenge 2026 | IDREA)",
-    category: "robotics",
-    featured: true,
-    date: "Aug 2026",
-    competition: "NeX-Gen Robotics Challenge 2026 (IDREA | Round 1 Concept Presentation)",
-    model3dUrl: "/models/vortex-crawler.glb",
-    cadSpecs: [
-      "Autodesk Fusion Parametric Assembly (3mm CNC Carbon Fiber Base Frame)",
-      "70mm Electric Ducted Fan (EDF) Active Vortex Impeller Core",
-      "Pololu Stamped Aluminum Motor Brackets & Custom Standoffs",
-      "Raspberry Pi 4 (ROS 2 Jazzy Supervisor) + ESP32 Node (FreeRTOS)",
-      "Flycolor 60A ESC & Dual HW-411 Buck Converters (12V to 5V Step-Down)",
-      "4x Motorabit 12V 164 RPM Planetary Gear Motors with Optical Encoders",
-      "Pololu 30T Continuous High-Friction Rubber Tread Belt Assembly",
-      "Passive N52 Neodymium Magnetic Arrays for Ferromagnetic Surface Lock"
-    ],
-    stack: [
-      "Autodesk Fusion 360",
-      "ROS 2 Jazzy",
-      "Raspberry Pi 4",
-      "ESP32 (FreeRTOS)",
-      "Dual BTS7960 H-Bridges",
-      "70mm EDF",
-      "MPU6050 IMU"
-    ],
-    stats: [
-      { label: "Holding Downforce", value: "45 N (EDF Vortex)" },
-      { label: "Payload Capacity", value: "1.5 kg (NDE Probes)" },
-      { label: "Control Dual-Tier", value: "ROS 2 / FreeRTOS" },
-      { label: "Motor PWM Frequency", value: "20 kHz" }
-    ],
-    cadUrl: "https://a360.co/3TZt13C",
-    githubUrl: "https://a360.co/3TZt13C",
-    caseStudySlug: "/projects/vortex-crawler",
-    summary: "Designed a 3D parametric CAD concept and mechatronic architecture in Autodesk Fusion 360 for an active aerodynamic vortex wall-climbing robot (70mm EDF generating 45 N holding downforce combined with passive N52 magnetic track locking). Modeled the complete assembly and formulated the dual-tier control hierarchy (ROS 2 Jazzy supervisor and ESP32 FreeRTOS actuation) for vertical Non-Destructive Evaluation (NDE) storage tank inspection, developed for the NeX-Gen Robotics Challenge 2026 concept presentation.",
-    highlights: [
-      "Engineered complete 3D parametric CAD assembly in Autodesk Fusion 360 with 3mm CNC carbon fiber base plates, Pololu 30T rubber tracks, and 4x 164 RPM planetary gear motors.",
-      "Designed mechanical integration for 1.5 kg payload capacity for Non-Destructive Evaluation (NDE) ultrasound probes and HD thermal inspection.",
-      "Architected dual-tier control scheme: ROS 2 Jazzy mission supervisor (RPi4) coupled with FreeRTOS 20 kHz deterministic motor PWM (ESP32).",
-      "Qualified for NeX-Gen Robotics Challenge 2026 (IDREA | Round 1 Concept Presentation)."
-    ],
-    architectureMermaid: `graph TD
-      RPi["Raspberry Pi 4 (ROS 2 Jazzy Supervisor)"] -->|UART Telemetry| ESP32["ESP32 (FreeRTOS Controller)"]
-      ESP32 -->|20 kHz PWM| Drivers["Dual BTS7960 43A H-Bridges"]
-      Drivers --> Motors["4x Planetary Gear Motors (164 RPM)"]
-      ESP32 -->|ESC Control| EDF["70mm EDF (45 N Vacuum Downforce)"]
-      Sensors["MPU6050 IMU + ToF LiDAR"] -->|50 Hz Feedback| ESP32`
   },
   {
     id: "autotwin-ai",
@@ -358,6 +249,115 @@ export const projectsData: ProjectItem[] = [
       ROI --> WPGM["Weld Pool Geometry Monitoring (Ellipse Fitting)"]
       WPGM --> ConvLSTM["PyTorch ConvLSTM Defect Head"]
       ConvLSTM --> ESTOP["Zero-Flapping Industrial Safety E-STOP Trip"]`
+  },
+  {
+    id: "name-that-llm",
+    title: "Name That LLM: Stylometric & Perplexity Model Attribution",
+    subtitle: "Kaggle Competition — Multi-LM Perplexity, DeBERTa-v3 ArcFace & Cross-Family Arbitrator",
+    category: "ai-vision",
+    featured: true,
+    date: "Dec 2026",
+    competition: "Kaggle Competition (Name That LLM)",
+    stack: [
+      "PyTorch",
+      "DeBERTa-v3-Large",
+      "ArcFace Metric Learning",
+      "Qwen / GLM Perplexity",
+      "Bayesian Ensembling",
+      "Kaggle"
+    ],
+    stats: [
+      { label: "Architecture", value: "DeBERTa + ArcFace" },
+      { label: "Calibration", value: "Multi-LM Perplexity" },
+      { label: "Iterations", value: "124+ Kernel Runs" },
+      { label: "Ensemble", value: "Bayesian Arbitrator" }
+    ],
+    demoUrl: "https://www.kaggle.com/code/deepark121/ntl-v124-731a-collision-08-qwen",
+    summary: "Engineered a multi-stage LLM attribution pipeline for the Kaggle Name That LLM competition, combining DeBERTa-v3-Large metric learning (ArcFace), multi-LM log-likelihood/perplexity features, and a Bayesian cross-family bleed arbitrator across 124+ iterative Kaggle kernel experiments.",
+    highlights: [
+      "Trained DeBERTa-v3-Large with ArcFace angular margin loss for fine-grained stylometric embedding separation.",
+      "Built multi-LM perplexity CV pipelines and soft-invariant collision resolvers across sibling model families.",
+      "Integrated length-aware Bayesian priors and hierarchical soft ensembling for robust leaderboard generalization."
+    ]
+  },
+  {
+    id: "gga-async-vlm-agent",
+    title: "GGA Async VLM Agent: Asynchronous Vision-Language Game Agent",
+    subtitle: "Kaggle Competition — Non-Blocking VLM Reasoning & Action Execution Loop",
+    category: "ai-vision",
+    featured: true,
+    date: "Dec 2026",
+    competition: "Kaggle Game Agent Challenge",
+    stack: [
+      "Python",
+      "Vision-Language Models",
+      "AsyncIO",
+      "POMDP Control",
+      "Kaggle"
+    ],
+    stats: [
+      { label: "Execution", value: "Async Non-Blocking" },
+      { label: "Modality", value: "Vision-Language (VLM)" },
+      { label: "Target", value: "Interactive Environments" },
+      { label: "Platform", value: "Kaggle Kernels" }
+    ],
+    demoUrl: "https://www.kaggle.com/code/deepark121/gga-async-vlm-agent",
+    summary: "Developed an asynchronous Vision-Language Model (VLM) game agent for interactive Kaggle agent environments, decoupling visual state perception from real-time action dispatch to prevent inference bottlenecks.",
+    highlights: [
+      "Decoupled VLM reasoning from environment stepping using an asynchronous execution pipeline.",
+      "Designed structured state-action prompting for real-time interactive decision making."
+    ]
+  },
+  {
+    id: "hybrid-vortex-crawler",
+    title: "Hybrid Vortex Crawler: Multi-Surface Wall-Climbing Robot (CAD Concept)",
+    subtitle: "Multi-Surface Vertical Scaling & NDE Payload Delivery (NeX-Gen Robotics Challenge 2026 | IDREA)",
+    category: "robotics",
+    featured: true,
+    date: "Aug 2026",
+    competition: "NeX-Gen Robotics Challenge 2026 (IDREA | Round 1 Concept Presentation)",
+    model3dUrl: "/models/vortex-crawler.glb",
+    cadSpecs: [
+      "Autodesk Fusion Parametric Assembly (3mm CNC Carbon Fiber Base Frame)",
+      "70mm Electric Ducted Fan (EDF) Active Vortex Impeller Core",
+      "Pololu Stamped Aluminum Motor Brackets & Custom Standoffs",
+      "Raspberry Pi 4 (ROS 2 Jazzy Supervisor) + ESP32 Node (FreeRTOS)",
+      "Flycolor 60A ESC & Dual HW-411 Buck Converters (12V to 5V Step-Down)",
+      "4x Motorabit 12V 164 RPM Planetary Gear Motors with Optical Encoders",
+      "Pololu 30T Continuous High-Friction Rubber Tread Belt Assembly",
+      "Passive N52 Neodymium Magnetic Arrays for Ferromagnetic Surface Lock"
+    ],
+    stack: [
+      "Autodesk Fusion 360",
+      "ROS 2 Jazzy",
+      "Raspberry Pi 4",
+      "ESP32 (FreeRTOS)",
+      "Dual BTS7960 H-Bridges",
+      "70mm EDF",
+      "MPU6050 IMU"
+    ],
+    stats: [
+      { label: "Holding Downforce", value: "45 N (EDF Vortex)" },
+      { label: "Payload Capacity", value: "1.5 kg (NDE Probes)" },
+      { label: "Control Dual-Tier", value: "ROS 2 / FreeRTOS" },
+      { label: "Motor PWM Frequency", value: "20 kHz" }
+    ],
+    cadUrl: "https://a360.co/3TZt13C",
+    githubUrl: "https://a360.co/3TZt13C",
+    caseStudySlug: "/projects/vortex-crawler",
+    summary: "Designed a 3D parametric CAD concept and mechatronic architecture in Autodesk Fusion 360 for an active aerodynamic vortex wall-climbing robot (70mm EDF generating 45 N holding downforce combined with passive N52 magnetic track locking). Modeled the complete assembly and formulated the dual-tier control hierarchy (ROS 2 Jazzy supervisor and ESP32 FreeRTOS actuation) for vertical Non-Destructive Evaluation (NDE) storage tank inspection, developed for the NeX-Gen Robotics Challenge 2026 concept presentation.",
+    highlights: [
+      "Engineered complete 3D parametric CAD assembly in Autodesk Fusion 360 with 3mm CNC carbon fiber base plates, Pololu 30T rubber tracks, and 4x 164 RPM planetary gear motors.",
+      "Designed mechanical integration for 1.5 kg payload capacity for Non-Destructive Evaluation (NDE) ultrasound probes and HD thermal inspection.",
+      "Architected dual-tier control scheme: ROS 2 Jazzy mission supervisor (RPi4) coupled with FreeRTOS 20 kHz deterministic motor PWM (ESP32).",
+      "Qualified for NeX-Gen Robotics Challenge 2026 (IDREA | Round 1 Concept Presentation)."
+    ],
+    architectureMermaid: `graph TD
+      RPi["Raspberry Pi 4 (ROS 2 Jazzy Supervisor)"] -->|UART Telemetry| ESP32["ESP32 (FreeRTOS Controller)"]
+      ESP32 -->|20 kHz PWM| Drivers["Dual BTS7960 43A H-Bridges"]
+      Drivers --> Motors["4x Planetary Gear Motors (164 RPM)"]
+      ESP32 -->|ESC Control| EDF["70mm EDF (45 N Vacuum Downforce)"]
+      Sensors["MPU6050 IMU + ToF LiDAR"] -->|50 Hz Feedback| ESP32`
   },
   {
     id: "oomwoo-coverage-planner",

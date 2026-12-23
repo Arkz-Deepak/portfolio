@@ -63,7 +63,7 @@ const PRESET_QUERIES: QueryPreset[] = [
     output: [
       '📦 OPEN TECHNICAL REPORT (PyPI: neurocode-ai): "On-Device Autonomous Software Engineering (NeuroCode)".',
       '   Author: Deepak R (Model Context Protocol / SWE-bench Lite Benchmark).',
-      '🚦 UNDER REVIEW (IEEE TITS dbb571bd): "AURA: Resilient Urban Traffic Signal Control via SMDP-RL".',
+      '🚦 UNDER REVISION (IEEE TITS dbb571bd): "AURA: Resilient Urban Traffic Signal Control via SMDP-RL".',
       '   First Author: Deepak R (Indexed on Zenodo DOI: 10.5281/zenodo.20265628).'
     ]
   },

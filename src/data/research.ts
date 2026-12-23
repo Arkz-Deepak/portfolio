@@ -24,7 +24,7 @@ export interface ResearchPublication {
   keyContributions: string[];
   citationBibtex: string;
   pdfUrl?: string;
-  status: 'Published Preprint' | 'Active Investigation' | 'Under Review';
+  status: 'Published Preprint' | 'Active Investigation' | 'Under Review' | 'Under Revision';
   figures?: ResearchFigure[];
   video?: ResearchVideo;
 }
@@ -34,11 +34,11 @@ export const researchData: ResearchPublication[] = [
     id: "traffic-rl-preprint",
     title: "AURA: Resilient Urban Traffic Signal Control via Semi-Markov Reinforcement Learning with Action-Duration Bounds and Shockwave-Mitigated Preemption",
     authors: ["Deepak R"],
-    venue: "IEEE Transactions on Intelligent Transportation Systems (TITS Under Review: dbb571bd) / Zenodo: 10.5281/zenodo.20265628",
+    venue: "IEEE Transactions on Intelligent Transportation Systems (TITS Under Revision: dbb571bd) / Zenodo: 10.5281/zenodo.20265628",
     doi: "10.5281/zenodo.20265628",
     doiUrl: "https://doi.org/10.5281/zenodo.20265628",
     publicationDate: "November 2026",
-    status: "Under Review",
+    status: "Under Revision",
     pdfUrl: "/papers/AURA_IEEE_TITS_Manuscript.pdf",
     abstract: "This paper presents AURA, a closed-loop, decentralized urban traffic management architecture integrating real-time computer vision telemetry with semi-Markov decision process reinforcement learning (SMDP-RL). Featuring action-duration bounds and shockwave-mitigated emergency vehicle preemption, AURA dynamically adjusts signal timing to maximize arterial throughput while reducing emergency transit delays and dissipating shockwaves 42% faster than actuated baselines.",
     keyContributions: [
