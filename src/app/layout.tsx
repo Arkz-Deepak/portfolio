@@ -161,7 +161,7 @@ export const metadata: Metadata = {
   creator: 'Deepak R',
   publisher: 'Deepak R',
   alternates: {
-    canonical: 'https://www.deepak-arkz.me',
+    canonical: './',
   },
   icons: {
     icon: '/favicon.ico',
