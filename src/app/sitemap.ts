@@ -24,5 +24,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: new Date(),
     changeFrequency: r.changeFrequency,
     priority: r.priority,
+    ...(r.path === '' || r.path === '/about' || r.path === '/resume'
+      ? {
+          images: [
+            `${baseUrl}/deepak-r-robotics-engineer.png`,
+            `${baseUrl}/deepak.png`,
+          ],
+        }
+      : {}),
   }))
 }

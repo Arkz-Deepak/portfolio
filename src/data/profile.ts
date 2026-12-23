@@ -36,7 +36,7 @@ export const profileData: ProfileData = {
   institution: "Dhaanish Ahmed College of Engineering",
   affiliation: "Anna University",
   graduationYear: "2024 – 2028",
-  avatarUrl: "/deepak.png",
+  avatarUrl: "/deepak-r-robotics-engineer.png",
   driveAvatarUrl: "https://lh3.googleusercontent.com/d/1t6hQ1fs7cHKKlhqdNVc4k9VxU5aJFZ51",
   resumeUrl: "/resume.pdf",
   resumeViewUrl: "/resume",

@@ -13,9 +13,9 @@ export default function ProfileAvatar({
   alt = `${profileData.name} — Robotics and Automation Engineer`,
   priority = false
 }: ProfileAvatarProps) {
-  // Source fallback chain: 1. GitHub local asset -> 2. Google Drive CDN -> 3. Legacy profile.jpg
+  // Source fallback chain: 1. SEO portrait -> 2. Google Drive CDN -> 3. profile.jpg
   const sources = [
-    profileData.avatarUrl || '/deepak.png',
+    profileData.avatarUrl || '/deepak-r-robotics-engineer.png',
     profileData.driveAvatarUrl || 'https://lh3.googleusercontent.com/d/1t6hQ1fs7cHKKlhqdNVc4k9VxU5aJFZ51',
     '/profile.jpg'
   ]
@@ -32,6 +32,9 @@ export default function ProfileAvatar({
     <img
       src={sources[currentIndex]}
       alt={alt}
+      title={alt}
+      width={1199}
+      height={1312}
       loading={priority ? 'eager' : 'lazy'}
       onError={handleError}
       className={className}

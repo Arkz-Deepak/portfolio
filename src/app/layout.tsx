@@ -45,9 +45,13 @@ const jsonLd = {
       url: 'https://www.deepak-arkz.me',
       image: {
         '@type': 'ImageObject',
-        url: 'https://www.deepak-arkz.me/deepak.png',
-        contentUrl: 'https://www.deepak-arkz.me/deepak.png',
-        caption: 'Deepak R (Robotics Deepak) — Robotics and Automation Engineer'
+        '@id': 'https://www.deepak-arkz.me/#profile-image',
+        url: 'https://www.deepak-arkz.me/deepak-r-robotics-engineer.png',
+        contentUrl: 'https://www.deepak-arkz.me/deepak-r-robotics-engineer.png',
+        width: 1199,
+        height: 1312,
+        name: 'Deepak R',
+        caption: 'Deepak R — Robotics and Automation Engineer (Chennai, India)'
       },
       jobTitle: 'Robotics & Automation Engineer | Physical AI Researcher',
       description: 'Official engineering portfolio and research archives of Deepak R (Robotics Deepak) — B.E. Robotics & Automation engineering student at Dhaanish Ahmed College of Engineering (DACE, Anna University) specializing in Physical AI, Embodied Robotics (MuJoCo/LeRobot), ROS 2 Jazzy, Autonomous Mobile Robots, Sim-to-Real Digital Twins, and Computer Vision.',
@@ -109,6 +113,14 @@ const jsonLd = {
         '@id': 'https://www.deepak-arkz.me/#person'
       },
       inLanguage: 'en-US'
+    },
+    {
+      '@type': 'ProfilePage',
+      '@id': 'https://www.deepak-arkz.me/#profilepage',
+      url: 'https://www.deepak-arkz.me',
+      name: 'Deepak R | Robotics & Automation Engineer',
+      mainEntity: { '@id': 'https://www.deepak-arkz.me/#person' },
+      primaryImageOfPage: { '@id': 'https://www.deepak-arkz.me/#profile-image' }
     }
   ]
 }
@@ -165,9 +177,9 @@ export const metadata: Metadata = {
     siteName: 'Deepak R Portfolio',
     images: [
       {
-        url: 'https://www.deepak-arkz.me/deepak.png',
-        width: 800,
-        height: 800,
+        url: 'https://www.deepak-arkz.me/deepak-r-robotics-engineer.png',
+        width: 1199,
+        height: 1312,
         alt: 'Deepak R — Robotics and Automation Engineer'
       },
       {
@@ -182,7 +194,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Deepak R | Robotics & Automation Engineer',
     description: 'Physical AI, ROS 2 Jazzy, Autonomous Systems & Sim-to-Real Digital Twins.',
-    images: ['https://www.deepak-arkz.me/deepak.png', '/images/og-card.png']
+    images: ['https://www.deepak-arkz.me/deepak-r-robotics-engineer.png', '/images/og-card.png']
   },
   verification: {
     google: 'EKpIS6UNRNpVPF-jDOJP4EqSZTAx_5HKQ-0QaxpFwRo',
@@ -216,6 +228,7 @@ export default function RootLayout({
         <meta name="profile:last_name" content="R" />
         <meta name="profile:username" content="Arkz-Deepak" />
         <meta name="msvalidate.01" content="7F5D6CB96D38AE70012DCEDBA213D60F" />
+        <link rel="image_src" href="https://www.deepak-arkz.me/deepak-r-robotics-engineer.png" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
